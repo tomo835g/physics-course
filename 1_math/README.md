@@ -21,7 +21,7 @@
 | 第7回 | ベクトル：向きと大きさのある量 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/07_vectors.ipynb) |
 | 第8回 | 内積と外積 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/08_dot_and_cross.ipynb) |
 | 第9回 | 微分方程式とは（変わり方の決まりから先を求める） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/09_what_is_ode.ipynb) |
-| 第10回 | 微分方程式をコンピュータで少しずつ解く（オイラー法） | 準備中 |
+| 第10回 | 微分方程式をコンピュータで少しずつ解く（オイラー法） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/10_euler_method.ipynb) |
 | 第11回 | 1階の微分方程式を解く（変数分離） | 準備中 |
 | 第12回 | 複素数と、指数関数と三角関数をつなぐ式（オイラーの公式） | 準備中 |
 | 第13回 | 振動の式を解く（2階の線形微分方程式） | 準備中 |
