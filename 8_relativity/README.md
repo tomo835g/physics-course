@@ -17,7 +17,7 @@
 | 第5回 | 見る人を取りかえる式（ローレンツ変換） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/05_lorentz.ipynb) |
 | 第6回 | 時間と空間を1枚の図で見る（時空図） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/06_spacetime_diagram.ipynb) |
 | 第7回 | 速さの足し算と双子のパラドックス | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/07_velocity_addition_twins.ipynb) |
-| 第8回 | エネルギーと運動量（$E=mc^2$、数学：小さい数の近似式） | 準備中 |
+| 第8回 | エネルギーと運動量（$E=mc^2$、数学：小さい数の近似式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/08_energy_momentum.ipynb) |
 | 第9回 | 身の回りの相対論（GPS・粒子加速器） | 準備中 |
 | 第10回 | 通してやってみる | 準備中 |
 
