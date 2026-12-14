@@ -18,7 +18,7 @@
 | 第6回 | すべてを1つにまとめる量（分配関数、数学：偏微分を急ぎ足で） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/06_partition_function.ipynb) |
 | 第7回 | 理想気体を統計力学で出し直す（数学：ガウス積分） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/07_ideal_gas.ipynb) |
 | 第8回 | 気体の分子の速さの分布 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/08_speed_distribution.ipynb) |
-| 第9回 | エネルギーの等分配と比熱 | 準備中 |
+| 第9回 | エネルギーの等分配と比熱 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/09_equipartition.ipynb) |
 | 第10回 | 固体の比熱：等分配が外れるとき（アインシュタイン模型） | 準備中 |
 | 第11回 | 2つの状態しかない粒子の集まり（磁石の性質） | 準備中 |
 | 第12回 | 小さな磁石が並ぶと何が起きるか（イジング模型と相転移） | 準備中 |
