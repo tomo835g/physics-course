@@ -40,7 +40,7 @@
 | 第19回 | 坂の向き（勾配）と、線に沿って足す（線積分） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/19_gradient_and_line_integrals.ipynb) |
 | 第20回 | 湧き出しと渦（発散と回転）と、面を貫く量（面積分） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/20_divergence_curl_flux.ipynb) |
 | 第21回 | ガウスの定理とストークスの定理 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/21_gauss_and_stokes.ipynb) |
-| 第22回 | 行列と連立一次方程式 | 準備中 |
+| 第22回 | 行列と連立一次方程式 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/22_matrices_and_linear_systems.ipynb) |
 | 第23回 | 固有値と固有ベクトル（向きを変えないベクトル） | 準備中 |
 | 第24回 | 波を正弦波の足し算に分ける（フーリエ級数） | 準備中 |
 | 第25回 | フーリエ変換 | 準備中 |
