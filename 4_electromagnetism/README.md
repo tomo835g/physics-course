@@ -43,7 +43,7 @@
 | 第22回 | 電磁波が生まれる：方程式から波動方程式を出す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/22_wave_equation.ipynb) |
 | 第23回 | 電磁波を動かして見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/23_em_wave_simulation.ipynb) |
 | 第24回 | 電磁波が運ぶエネルギー、光の反射と偏光 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/24_energy_reflection_polarization.ipynb) |
-| 第25回 | 通してやってみる | 準備中 |
+| 第25回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/25_putting_it_together.ipynb) |
 
 ---
 
