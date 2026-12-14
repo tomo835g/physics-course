@@ -15,7 +15,7 @@
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/01_ai.ipynb) |
 | 第2回 | 電荷とクーロンの法則 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/02_coulomb.ipynb) |
 | 第3回 | 電場：電荷のまわりの空間に力の場がある | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/03_electric_field.ipynb) |
-| 第4回 | 広がった電荷が作る電場（数学：面や立体で足し合わせる（重積分）） | 準備中 |
+| 第4回 | 広がった電荷が作る電場（数学：面や立体で足し合わせる（重積分）） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/04_continuous_charge.ipynb) |
 | 第5回 | 数学：面を貫く量を足す（流束と面積分） | 準備中 |
 | 第6回 | ガウスの法則 | 準備中 |
 | 第7回 | 電位：電気の山と谷（電場はその坂）（数学：線積分と勾配） | 準備中 |
