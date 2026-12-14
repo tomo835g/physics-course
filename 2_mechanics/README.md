@@ -21,7 +21,7 @@
 | 第7回 | 空気の抵抗がある落下（数学：変数分離で解く） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/07_drag.ipynb) |
 | 第8回 | ばねにつけたおもりの振動（単振動） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/08_oscillation.ipynb) |
 | 第9回 | 仕事と運動エネルギー（数学：内積と、積分で仕事を足し合わせる） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/09_work_energy.ipynb) |
-| 第10回 | 位置エネルギーとエネルギーの保存 | 準備中 |
+| 第10回 | 位置エネルギーとエネルギーの保存 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/10_energy_conservation.ipynb) |
 | 第11回 | 運動量の保存と衝突 | 準備中 |
 | 第12回 | 円運動と向心力 | 準備中 |
 | 第13回 | 万有引力と惑星の動き | 準備中 |
