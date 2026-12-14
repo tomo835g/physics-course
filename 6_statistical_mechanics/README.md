@@ -21,7 +21,7 @@
 | 第9回 | エネルギーの等分配と比熱 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/09_equipartition.ipynb) |
 | 第10回 | 固体の比熱：等分配が外れるとき（アインシュタイン模型） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/10_einstein_solid.ipynb) |
 | 第11回 | 2つの状態しかない粒子の集まり（磁石の性質） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/11_two_level_paramagnet.ipynb) |
-| 第12回 | 小さな磁石が並ぶと何が起きるか（イジング模型と相転移） | 準備中 |
+| 第12回 | 小さな磁石が並ぶと何が起きるか（イジング模型と相転移） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/12_ising_model.ipynb) |
 | 第13回 | でたらめな動きと広がり（ランダムウォークと拡散） | 準備中 |
 | 第14回 | 熱い物が出す光（黒体放射） | 準備中 |
 | 第15回 | 通してやってみる | 準備中 |
