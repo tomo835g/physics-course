@@ -19,7 +19,7 @@
 | 第7回 | 速さの足し算と双子のパラドックス | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/07_velocity_addition_twins.ipynb) |
 | 第8回 | エネルギーと運動量（$E=mc^2$、数学：小さい数の近似式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/08_energy_momentum.ipynb) |
 | 第9回 | 身の回りの相対論（GPS・粒子加速器） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/09_everyday_relativity.ipynb) |
-| 第10回 | 通してやってみる | 準備中 |
+| 第10回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/10_project.ipynb) |
 
 ---
 
