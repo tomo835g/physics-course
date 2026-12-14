@@ -12,7 +12,7 @@
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/01_ai_in_this_book.ipynb) |
 | 第2回 | 単振動を式で解く（数学：三角関数と複素数で表す） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/02_simple_harmonic_motion.ipynb) |
-| 第3回 | 振り子：小さく振れるときと大きく振れるとき | 準備中 |
+| 第3回 | 振り子：小さく振れるときと大きく振れるとき | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/03_pendulum.ipynb) |
 | 第4回 | だんだん弱まる振動（減衰振動） | 準備中 |
 | 第5回 | 外から揺らす振動と共振 | 準備中 |
 | 第6回 | 2つの振り子をばねでつなぐ（連成振動） | 準備中 |
