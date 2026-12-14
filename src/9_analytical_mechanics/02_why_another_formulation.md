@@ -349,7 +349,7 @@ print("∂T/∂φ =", sp.diff(T_polar, phi_))
 ```
 
 - $\partial T/\partial \dot{r} = m\dot{r}$：外向きの運動量
-- $\partial T/\partial r = m r\dot{\varphi}^2$：運動エネルギーが **位置 $r$ にもよる** ので 0 になりません。これは、前の節の加速度に出てきた余分な項 $-r\dot{\varphi}^2$ と同じ形です。ラグランジュの方程式では、この項から極座標の余分な項が自動で出てきます（第5回「ラグランジュの方程式で振り子やばねを解く」で使います）
+- $\partial T/\partial r = m r\dot{\varphi}^2$：運動エネルギーが **位置 $r$ にもよる** ので 0 になりません。これは、前の節の加速度に出てきた余分な項 $-r\dot{\varphi}^2$ と同じ形です。ラグランジュの方程式では、この項から極座標の余分な項が自動で出てきます（第4回「最小作用の原理とラグランジアン」で確かめます）
 - $\partial T/\partial \dot{\varphi} = m r^2\dot{\varphi}$：回転の勢い（角運動量）
 - $\partial T/\partial \varphi = 0$：運動エネルギーは角度 $\varphi$ によらない
 
