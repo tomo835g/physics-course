@@ -26,7 +26,7 @@
 | 第12回 | 数学：行列と固有値を急ぎ足で | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/12_matrices.ipynb) |
 | 第13回 | 状態をベクトルで表す（重ね合わせと測定） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/13_state_vectors.ipynb) |
 | 第14回 | 位置と運動量は同時に決まらない（不確定性関係） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/14_uncertainty.ipynb) |
-| 第15回 | 通してやってみる | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/15_project.ipynb) |
 
 ## 第2部「原子とスピン」
 
