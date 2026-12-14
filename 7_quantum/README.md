@@ -14,7 +14,7 @@
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/01_ai.ipynb) |
 | 第2回 | それまでの物理で説明できなかったこと（黒体放射・光電効果・原子の光） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/02_old_puzzles.ipynb) |
-| 第3回 | 粒子なのに干渉する（二重スリット） | 準備中 |
+| 第3回 | 粒子なのに干渉する（二重スリット） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/03_double_slit.ipynb) |
 | 第4回 | シュレーディンガー方程式 | 準備中 |
 | 第5回 | 波動関数と確率（数学：確率の平均とばらつき） | 準備中 |
 | 第6回 | 箱に閉じこめた粒子 | 準備中 |
