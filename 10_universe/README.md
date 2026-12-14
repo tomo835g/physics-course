@@ -19,7 +19,7 @@
 | 第7回 | 星を光らせるエネルギー（核融合と $E=mc^2$） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/07_nuclear_fusion.ipynb) |
 | 第8回 | 星の一生：重さで決まる寿命と行き先（白色矮星・超新星爆発・中性子星・ブラックホール） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/08_life_of_stars.ipynb) |
 | 第9回 | 遠ざかる銀河：赤方偏移とハッブルの法則（遠くの銀河までの距離を測る物差し） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/09_redshift_and_hubble_law.ipynb) |
-| 第10回 | 見えない重さ：銀河の回転曲線とダークマター | 準備中 |
+| 第10回 | 見えない重さ：銀河の回転曲線とダークマター | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/10_rotation_curves_and_dark_matter.ipynb) |
 | 第11回 | 膨らむ宇宙の式を、膨らむ球の中の物のエネルギーの保存から出す（フリードマン方程式） | 準備中 |
 | 第12回 | フリードマン方程式を数値で解く：宇宙の年齢と、膨らみ続けるか縮むか（数学：微分方程式を少しずつ解く） | 準備中 |
 | 第13回 | 加速する膨張と、正体の分からないダークエネルギー（物・光・ダークエネルギーの薄まり方の違い） | 準備中 |
