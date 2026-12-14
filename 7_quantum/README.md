@@ -43,7 +43,7 @@
 | 第22回 | 同じ粒子が2つ以上あるとき（フェルミ粒子とボース粒子、パウリの原理） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/22_identical_particles.ipynb) |
 | 第23回 | たくさんの電子をもつ原子と周期表 | [GitHub で読む](../7_quantum/part2/23_periodic_table.md) |
 | 第24回 | 固体の中の電子（バンドと半導体） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/24_bands_semiconductors.ipynb) |
-| 第25回 | 通してやってみる | 準備中 |
+| 第25回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/25_helium_spectrum.ipynb) |
 
 ---
 
