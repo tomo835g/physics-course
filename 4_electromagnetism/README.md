@@ -23,7 +23,7 @@
 | 第9回 | 電流と抵抗、回路の決まり（オームの法則とキルヒホッフの法則） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/09_current_circuit.ipynb) |
 | 第10回 | コンデンサの充電と放電（RC 回路） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/10_rc_circuit.ipynb) |
 | 第11回 | 磁場と、動く電荷が受ける力（ローレンツ力） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/11_magnetic_force.ipynb) |
-| 第12回 | 磁場の中を回る粒子 | 準備中 |
+| 第12回 | 磁場の中を回る粒子 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/12_cyclotron.ipynb) |
 | 第13回 | 電流が作る磁場（ビオ・サバールの法則） | 準備中 |
 | 第14回 | 電流のまわりを一周して磁場を求める（アンペールの法則） | 準備中 |
 | 第15回 | 通してやってみる | 準備中 |
