@@ -36,7 +36,7 @@
 |---|---|---|
 | 第16回 | 磁場が変わると電流が流れる（電磁誘導） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/16_induction.ipynb) |
 | 第17回 | コイルと磁場にたまるエネルギー | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/17_inductance.ipynb) |
-| 第18回 | 交流回路と共振（RLC 回路） | 準備中 |
+| 第18回 | 交流回路と共振（RLC 回路） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/18_ac_rlc.ipynb) |
 | 第19回 | 電場が変わっても磁場ができる（変位電流）と、マクスウェル方程式（積分の形） | 準備中 |
 | 第20回 | 数学：湧き出しと渦（発散と回転） | 準備中 |
 | 第21回 | マクスウェル方程式を各点の式に書き直す（微分の形） | 準備中 |
