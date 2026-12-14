@@ -41,7 +41,7 @@
 | 第20回 | 数学：湧き出しと渦（発散と回転） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/20_div_curl.ipynb) |
 | 第21回 | マクスウェル方程式を各点の式に書き直す（微分の形） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/21_maxwell_differential.ipynb) |
 | 第22回 | 電磁波が生まれる：方程式から波動方程式を出す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/22_wave_equation.ipynb) |
-| 第23回 | 電磁波を動かして見る | 準備中 |
+| 第23回 | 電磁波を動かして見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part2/23_em_wave_simulation.ipynb) |
 | 第24回 | 電磁波が運ぶエネルギー、光の反射と偏光 | 準備中 |
 | 第25回 | 通してやってみる | 準備中 |
 
