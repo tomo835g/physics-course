@@ -25,7 +25,7 @@
 | 第13回 | 加速する膨張と、正体の分からないダークエネルギー（物・光・ダークエネルギーの薄まり方の違い） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/13_dark_energy.ipynb) |
 | 第14回 | 宇宙が透き通ったときの光：熱い初期宇宙の名残（宇宙マイクロ波背景放射） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/14_cosmic_microwave_background.ipynb) |
 | 第15回 | 最初の3分間で軽い元素（ヘリウムなど）ができる（ビッグバン元素合成） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/15_big_bang_nucleosynthesis.ipynb) |
-| 第16回 | 通してやってみる | 準備中 |
+| 第16回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/16_putting_it_together.ipynb) |
 
 ---
 
