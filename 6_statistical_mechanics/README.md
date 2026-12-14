@@ -24,7 +24,7 @@
 | 第12回 | 小さな磁石が並ぶと何が起きるか（イジング模型と相転移） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/12_ising_model.ipynb) |
 | 第13回 | でたらめな動きと広がり（ランダムウォークと拡散） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/13_random_walk_diffusion.ipynb) |
 | 第14回 | 熱い物が出す光（黒体放射） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/14_blackbody_radiation.ipynb) |
-| 第15回 | 通してやってみる | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/15_putting_it_together.ipynb) |
 
 ---
 
