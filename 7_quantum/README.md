@@ -40,7 +40,7 @@
 | 第19回 | 小さな磁石としての電子（スピン） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/19_spin.ipynb) |
 | 第20回 | 2つの状態だけの系と量子ビット | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/20_two_level_qubit.ipynb) |
 | 第21回 | 離れていてもつながる状態（量子もつれ）と量子コンピュータの入り口 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/21_entanglement.ipynb) |
-| 第22回 | 同じ粒子が2つ以上あるとき（フェルミ粒子とボース粒子、パウリの原理） | 準備中 |
+| 第22回 | 同じ粒子が2つ以上あるとき（フェルミ粒子とボース粒子、パウリの原理） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/22_identical_particles.ipynb) |
 | 第23回 | たくさんの電子をもつ原子と周期表 | 準備中 |
 | 第24回 | 固体の中の電子（バンドと半導体） | 準備中 |
 | 第25回 | 通してやってみる | 準備中 |
