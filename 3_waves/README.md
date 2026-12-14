@@ -25,7 +25,7 @@
 | 第13回 | 干渉と回折（2つのすき間を通る光） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/13_interference_diffraction.ipynb) |
 | 第14回 | 近づく音は高く聞こえる（ドップラー効果） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/14_doppler.ipynb) |
 | 第15回 | 波の固まりの進み方（波束と群速度） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/15_wave_packets.ipynb) |
-| 第16回 | 通してやってみる | 準備中 |
+| 第16回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/16_review.ipynb) |
 
 ---
 
