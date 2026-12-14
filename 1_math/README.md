@@ -26,7 +26,7 @@
 | 第12回 | 複素数と、指数関数と三角関数をつなぐ式（オイラーの公式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/12_complex_and_euler_formula.ipynb) |
 | 第13回 | 振動の式を解く（2階の線形微分方程式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/13_second_order_linear_ode.ipynb) |
 | 第14回 | 変数が2つ以上の関数と偏微分 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/14_partial_derivatives.ipynb) |
-| 第15回 | 通してやってみる | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/15_putting_it_together.ipynb) |
 
 ## 第2部「電磁気・熱・量子のための数学」
 
