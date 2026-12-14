@@ -18,7 +18,7 @@
 | 第4回 | シュレーディンガー方程式 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/04_schrodinger.ipynb) |
 | 第5回 | 波動関数と確率（数学：確率の平均とばらつき） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/05_probability.ipynb) |
 | 第6回 | 箱に閉じこめた粒子 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/06_particle_in_box.ipynb) |
-| 第7回 | 波の固まりが動き、広がる | 準備中 |
+| 第7回 | 波の固まりが動き、広がる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/07_wave_packet.ipynb) |
 | 第8回 | シュレーディンガー方程式をコンピュータで解く | 準備中 |
 | 第9回 | 壁をすり抜ける（トンネル効果） | 準備中 |
 | 第10回 | 量子の振動（調和振動子）：エネルギーが等間隔に並ぶ | 準備中 |
