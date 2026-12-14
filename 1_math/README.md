@@ -47,7 +47,7 @@
 | 第26回 | 場所と時間で変わる量の式（偏微分方程式：波動方程式と拡散方程式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/26_pde_wave_diffusion.ipynb) |
 | 第27回 | 確率と分布（平均とばらつき） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/27_probability_distributions.ipynb) |
 | 第28回 | 物理によく出る積分（ガウス積分）と、大きな数の近似（スターリングの公式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/28_gaussian_and_stirling.ipynb) |
-| 第29回 | 通してやってみる | 準備中 |
+| 第29回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/29_putting_it_together.ipynb) |
 
 ---
 
