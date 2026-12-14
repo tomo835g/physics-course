@@ -24,7 +24,7 @@
 | 第10回 | 位置エネルギーとエネルギーの保存 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/10_energy_conservation.ipynb) |
 | 第11回 | 運動量の保存と衝突 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/11_momentum.ipynb) |
 | 第12回 | 円運動と向心力 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/12_circular.ipynb) |
-| 第13回 | 万有引力と惑星の動き | 準備中 |
+| 第13回 | 万有引力と惑星の動き | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/13_gravity.ipynb) |
 | 第14回 | 物を回そうとする働き（トルク）と角運動量の保存（数学：外積） | 準備中 |
 | 第15回 | 通してやってみる | 準備中 |
 
