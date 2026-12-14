@@ -12,7 +12,7 @@
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/8_relativity/01_ai.ipynb) |
 | 第2回 | 光の速さはだれから見ても同じ | [GitHub で読む](../8_relativity/02_light_speed.md) |
-| 第3回 | 「同時」は見る人によってずれる | 準備中 |
+| 第3回 | 「同時」は見る人によってずれる | [GitHub で読む](../8_relativity/03_simultaneity.md) |
 | 第4回 | 動く時計は遅れ、動く物は縮む | 準備中 |
 | 第5回 | 見る人を取りかえる式（ローレンツ変換） | 準備中 |
 | 第6回 | 時間と空間を1枚の図で見る（時空図） | 準備中 |
