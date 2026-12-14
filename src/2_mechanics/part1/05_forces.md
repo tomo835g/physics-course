@@ -14,7 +14,7 @@ jupyter:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/05_forces.ipynb)
 
-作者：Tomohiko KONNO ／ 出典：https://github.com/tomo835g/physics-course ／ ライセンス：文章 CC BY 4.0、コード MIT
+作者：紺野友彦（Tomohiko KONNO） ／ 出典：https://github.com/tomo835g/physics-course ／ ライセンス：文章 CC BY 4.0、コード MIT
 
 分からないところは AI に聞いてみよう（やり方は、この教材の第1回「この教材での AI の使い方」）
 
