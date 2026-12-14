@@ -21,7 +21,7 @@
 | 第7回 | 波の固まりが動き、広がる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/07_wave_packet.ipynb) |
 | 第8回 | シュレーディンガー方程式をコンピュータで解く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/08_numerical.ipynb) |
 | 第9回 | 壁をすり抜ける（トンネル効果） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/09_tunneling.ipynb) |
-| 第10回 | 量子の振動（調和振動子）：エネルギーが等間隔に並ぶ | 準備中 |
+| 第10回 | 量子の振動（調和振動子）：エネルギーが等間隔に並ぶ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/10_harmonic_oscillator.ipynb) |
 | 第11回 | 測れる量と演算子、期待値 | 準備中 |
 | 第12回 | 数学：行列と固有値を急ぎ足で | 準備中 |
 | 第13回 | 状態をベクトルで表す（重ね合わせと測定） | 準備中 |
