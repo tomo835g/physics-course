@@ -17,7 +17,7 @@
 | 第5回 | ラグランジュの方程式で振り子やばねを解く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/05_lagrange_equations.ipynb) |
 | 第6回 | 2つつないだ振り子（二重振り子とカオス） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/06_double_pendulum_chaos.ipynb) |
 | 第7回 | 対称性があると保存する量がある（ネーターの定理） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/07_noether_theorem.ipynb) |
-| 第8回 | ハミルトニアンとハミルトンの方程式 | 準備中 |
+| 第8回 | ハミルトニアンとハミルトンの方程式 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/08_hamilton_equations.ipynb) |
 | 第9回 | 位置と運動量の平面で運動を見る（位相空間） | 準備中 |
 | 第10回 | 量子力学と統計力学へのつながり | 準備中 |
 | 第11回 | 通してやってみる | 準備中 |
