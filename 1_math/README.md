@@ -12,7 +12,7 @@
 
 | 回 | 内容 | 開く |
 |---|---|---|
-| 第1回 | この教材での AI の使い方 | 準備中 |
+| 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/01_ai_in_this_book.ipynb) |
 | 第2回 | 物理の量と単位、次元で式を確かめる | 準備中 |
 | 第3回 | 微分の復習：変わる速さを表す | 準備中 |
 | 第4回 | 積分の復習：少しずつ足し合わせる | 準備中 |
