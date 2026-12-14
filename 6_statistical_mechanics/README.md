@@ -14,7 +14,7 @@
 | 第2回 | 熱力学の要点を急ぎ足で（温度・エントロピー・自由エネルギー） | [GitHub で読む](../6_statistical_mechanics/02_thermo_review.md) |
 | 第3回 | 数学：場合の数と確率、大きな数の近似（スターリングの公式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/03_counting_and_stirling.ipynb) |
 | 第4回 | 粒子の並べ方を数える：エントロピーの正体 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/04_entropy_counting.ipynb) |
-| 第5回 | エネルギーの分かれ方（ボルツマン分布） | 準備中 |
+| 第5回 | エネルギーの分かれ方（ボルツマン分布） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/05_boltzmann_distribution.ipynb) |
 | 第6回 | すべてを1つにまとめる量（分配関数、数学：偏微分を急ぎ足で） | 準備中 |
 | 第7回 | 理想気体を統計力学で出し直す（数学：ガウス積分） | 準備中 |
 | 第8回 | 気体の分子の速さの分布 | 準備中 |
