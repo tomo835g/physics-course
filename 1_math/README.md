@@ -18,7 +18,7 @@
 | 第4回 | 積分の復習：少しずつ足し合わせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/04_integral_review.ipynb) |
 | 第5回 | 三角関数・指数関数・対数関数の微分と積分 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/05_trig_exp_log.ipynb) |
 | 第6回 | 近くを直線や放物線で近づける（テイラー展開） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/06_taylor_expansion.ipynb) |
-| 第7回 | ベクトル：向きと大きさのある量 | 準備中 |
+| 第7回 | ベクトル：向きと大きさのある量 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/07_vectors.ipynb) |
 | 第8回 | 内積と外積 | 準備中 |
 | 第9回 | 微分方程式とは（変わり方の決まりから先を求める） | 準備中 |
 | 第10回 | 微分方程式をコンピュータで少しずつ解く（オイラー法） | 準備中 |
