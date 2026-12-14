@@ -15,7 +15,7 @@
 | 第3回 | 気体の状態を表す式（理想気体の状態方程式） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/03_ideal_gas.ipynb) |
 | 第4回 | 気体の圧力を分子の衝突から出す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/04_kinetic_pressure.ipynb) |
 | 第5回 | 熱もエネルギー（熱力学第1法則）と、気体の温まりにくさ（比熱） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/05_first_law.ipynb) |
-| 第6回 | 気体の膨らみ方と仕事（等温変化と断熱変化） | 準備中 |
+| 第6回 | 気体の膨らみ方と仕事（等温変化と断熱変化） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/06_isothermal_adiabatic.ipynb) |
 | 第7回 | 熱を仕事に変える（熱機関とカルノーサイクル） | 準備中 |
 | 第8回 | 熱を低い所から高い所へ運ぶ（冷蔵庫とヒートポンプ） | 準備中 |
 | 第9回 | ひとりでには元に戻らない（熱力学第2法則） | 準備中 |
