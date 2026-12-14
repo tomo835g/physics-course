@@ -24,7 +24,7 @@
 | 第10回 | 量子の振動（調和振動子）：エネルギーが等間隔に並ぶ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/10_harmonic_oscillator.ipynb) |
 | 第11回 | 測れる量と演算子、期待値 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/11_operators.ipynb) |
 | 第12回 | 数学：行列と固有値を急ぎ足で | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/12_matrices.ipynb) |
-| 第13回 | 状態をベクトルで表す（重ね合わせと測定） | 準備中 |
+| 第13回 | 状態をベクトルで表す（重ね合わせと測定） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/13_state_vectors.ipynb) |
 | 第14回 | 位置と運動量は同時に決まらない（不確定性関係） | 準備中 |
 | 第15回 | 通してやってみる | 準備中 |
 
