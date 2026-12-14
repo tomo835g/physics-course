@@ -18,7 +18,7 @@
 | 第6回 | 2つの振り子をばねでつなぐ（連成振動） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/06_coupled_oscillators.ipynb) |
 | 第7回 | 振動をばらばらの揺れ方に分ける（数学：行列と固有値を急ぎ足で） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/07_normal_modes.ipynb) |
 | 第8回 | たくさんのおもりをつなぐと波になる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/08_chain_to_wave.ipynb) |
-| 第9回 | 波を式で表す（波動方程式、数学：偏微分を急ぎ足で） | 準備中 |
+| 第9回 | 波を式で表す（波動方程式、数学：偏微分を急ぎ足で） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/09_wave_equation.ipynb) |
 | 第10回 | 波の重ね合わせと定常波（弦の振動） | 準備中 |
 | 第11回 | 音を正弦波に分ける（数学：フーリエ級数） | 準備中 |
 | 第12回 | 波の反射と屈折 | 準備中 |
