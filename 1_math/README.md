@@ -38,7 +38,7 @@
 | 第17回 | 円や球に合った座標（極座標・円筒座標・球座標） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/17_coordinates.ipynb) |
 | 第18回 | 場所ごとに決まる量（スカラー場とベクトル場）を絵にする | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/18_scalar_and_vector_fields.ipynb) |
 | 第19回 | 坂の向き（勾配）と、線に沿って足す（線積分） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/19_gradient_and_line_integrals.ipynb) |
-| 第20回 | 湧き出しと渦（発散と回転）と、面を貫く量（面積分） | 準備中 |
+| 第20回 | 湧き出しと渦（発散と回転）と、面を貫く量（面積分） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part2/20_divergence_curl_flux.ipynb) |
 | 第21回 | ガウスの定理とストークスの定理 | 準備中 |
 | 第22回 | 行列と連立一次方程式 | 準備中 |
 | 第23回 | 固有値と固有ベクトル（向きを変えないベクトル） | 準備中 |
