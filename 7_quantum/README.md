@@ -34,7 +34,7 @@
 
 | 回 | 内容 | 開く |
 |---|---|---|
-| 第16回 | 3次元の運動：立体の箱と、球のまわりの運動（数学：球座標） | 準備中 |
+| 第16回 | 3次元の運動：立体の箱と、球のまわりの運動（数学：球座標） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part2/16_3d_motion.ipynb) |
 | 第17回 | 量子の角運動量：とびとびの値と、向きによる波動関数の形（球面調和関数） | 準備中 |
 | 第18回 | 水素原子 | 準備中 |
 | 第19回 | 小さな磁石としての電子（スピン） | 準備中 |
