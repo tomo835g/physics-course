@@ -18,7 +18,7 @@
 | 第4回 | 運動の3つの法則（力と加速度） | [GitHub で読む](../2_mechanics/part1/04_laws.md) |
 | 第5回 | いろいろな力（重力・垂直抗力・摩擦・ばねの力） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/05_forces.ipynb) |
 | 第6回 | 運動方程式をコンピュータで解く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/06_numerical.ipynb) |
-| 第7回 | 空気の抵抗がある落下（数学：変数分離で解く） | 準備中 |
+| 第7回 | 空気の抵抗がある落下（数学：変数分離で解く） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/07_drag.ipynb) |
 | 第8回 | ばねにつけたおもりの振動（単振動） | 準備中 |
 | 第9回 | 仕事と運動エネルギー（数学：内積と、積分で仕事を足し合わせる） | 準備中 |
 | 第10回 | 位置エネルギーとエネルギーの保存 | 準備中 |
