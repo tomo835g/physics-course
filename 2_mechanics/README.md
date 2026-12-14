@@ -35,7 +35,7 @@
 | 回 | 内容 | 開く |
 |---|---|---|
 | 第16回 | 動いている乗り物の中から見た運動（慣性力・遠心力・コリオリの力） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part2/16_frames.ipynb) |
-| 第17回 | たくさんの粒子の運動と重心 | 準備中 |
+| 第17回 | たくさんの粒子の運動と重心 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part2/17_center_of_mass.ipynb) |
 | 第18回 | 2つの天体の運動を1つにまとめて解く（二体問題とケプラーの法則） | 準備中 |
 | 第19回 | 形の変わらない物体のつりあい | 準備中 |
 | 第20回 | 物体の回りにくさ（慣性モーメント） | 準備中 |
