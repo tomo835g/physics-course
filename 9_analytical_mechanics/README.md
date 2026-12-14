@@ -15,7 +15,7 @@
 | 第3回 | 一番短い道・一番速い道を探す（変分法） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/03_calculus_of_variations.ipynb) |
 | 第4回 | 最小作用の原理とラグランジアン | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/04_least_action.ipynb) |
 | 第5回 | ラグランジュの方程式で振り子やばねを解く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/05_lagrange_equations.ipynb) |
-| 第6回 | 2つつないだ振り子（二重振り子とカオス） | 準備中 |
+| 第6回 | 2つつないだ振り子（二重振り子とカオス） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/06_double_pendulum_chaos.ipynb) |
 | 第7回 | 対称性があると保存する量がある（ネーターの定理） | 準備中 |
 | 第8回 | ハミルトニアンとハミルトンの方程式 | 準備中 |
 | 第9回 | 位置と運動量の平面で運動を見る（位相空間） | 準備中 |
