@@ -20,7 +20,7 @@
 | 第8回 | 熱を低い所から高い所へ運ぶ（冷蔵庫とヒートポンプ） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/08_refrigerator_heat_pump.ipynb) |
 | 第9回 | ひとりでには元に戻らない（熱力学第2法則） | [GitHub で読む](../5_thermodynamics/09_second_law.md) |
 | 第10回 | エントロピー | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/10_entropy.ipynb) |
-| 第11回 | 数学：変数が2つ以上の関数と偏微分 | 準備中 |
+| 第11回 | 数学：変数が2つ以上の関数と偏微分 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/11_partial_derivatives.ipynb) |
 | 第12回 | 自由エネルギーと、変化の向き | 準備中 |
 | 第13回 | 水が氷や水蒸気になる（相転移） | 準備中 |
 | 第14回 | 熱が伝わる速さ（熱伝導） | 準備中 |
