@@ -15,7 +15,7 @@
 | 第3回 | 振り子：小さく振れるときと大きく振れるとき | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/03_pendulum.ipynb) |
 | 第4回 | だんだん弱まる振動（減衰振動） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/04_damped_oscillation.ipynb) |
 | 第5回 | 外から揺らす振動と共振 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/05_driven_resonance.ipynb) |
-| 第6回 | 2つの振り子をばねでつなぐ（連成振動） | 準備中 |
+| 第6回 | 2つの振り子をばねでつなぐ（連成振動） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/3_waves/06_coupled_oscillators.ipynb) |
 | 第7回 | 振動をばらばらの揺れ方に分ける（数学：行列と固有値を急ぎ足で） | 準備中 |
 | 第8回 | たくさんのおもりをつなぐと波になる | 準備中 |
 | 第9回 | 波を式で表す（波動方程式、数学：偏微分を急ぎ足で） | 準備中 |
