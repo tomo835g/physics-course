@@ -19,7 +19,7 @@
 | 第5回 | 数学：面を貫く量を足す（流束と面積分） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/05_flux.ipynb) |
 | 第6回 | ガウスの法則 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/06_gauss_law.ipynb) |
 | 第7回 | 電位：電気の山と谷（電場はその坂）（数学：線積分と勾配） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/07_potential.ipynb) |
-| 第8回 | 導体とコンデンサ、電場にたまるエネルギー | 準備中 |
+| 第8回 | 導体とコンデンサ、電場にたまるエネルギー | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/08_conductor_capacitor.ipynb) |
 | 第9回 | 電流と抵抗、回路の決まり（オームの法則とキルヒホッフの法則） | 準備中 |
 | 第10回 | コンデンサの充電と放電（RC 回路） | 準備中 |
 | 第11回 | 磁場と、動く電荷が受ける力（ローレンツ力） | 準備中 |
