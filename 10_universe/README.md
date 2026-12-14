@@ -11,7 +11,7 @@
 | 回 | 内容 | 開く |
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/01_ai_in_this_book.ipynb) |
-| 第2回 | 星までの距離と星の明るさ（年周視差と等級、数学：対数で桁を扱う） | 準備中 |
+| 第2回 | 星までの距離と星の明るさ（年周視差と等級、数学：対数で桁を扱う） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/10_universe/02_distance_and_brightness.ipynb) |
 | 第3回 | 熱い物が出す光と星の色（黒体放射） | 準備中 |
 | 第4回 | 光を虹に分けて星を調べる（スペクトルと吸収線） | 準備中 |
 | 第5回 | 星の明るさと色を1枚の図に並べる（HR図） | 準備中 |
