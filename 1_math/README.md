@@ -15,7 +15,7 @@
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/01_ai_in_this_book.ipynb) |
 | 第2回 | 物理の量と単位、次元で式を確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/02_units_and_dimensions.ipynb) |
 | 第3回 | 微分の復習：変わる速さを表す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/03_derivative_review.ipynb) |
-| 第4回 | 積分の復習：少しずつ足し合わせる | 準備中 |
+| 第4回 | 積分の復習：少しずつ足し合わせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/1_math/part1/04_integral_review.ipynb) |
 | 第5回 | 三角関数・指数関数・対数関数の微分と積分 | 準備中 |
 | 第6回 | 近くを直線や放物線で近づける（テイラー展開） | 準備中 |
 | 第7回 | ベクトル：向きと大きさのある量 | 準備中 |
