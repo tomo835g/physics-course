@@ -12,7 +12,7 @@
 
 | 回 | 内容 | 開く |
 |---|---|---|
-| 第1回 | この教材での AI の使い方 | 準備中 |
+| 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/7_quantum/part1/01_ai.ipynb) |
 | 第2回 | それまでの物理で説明できなかったこと（黒体放射・光電効果・原子の光） | 準備中 |
 | 第3回 | 粒子なのに干渉する（二重スリット） | 準備中 |
 | 第4回 | シュレーディンガー方程式 | 準備中 |
