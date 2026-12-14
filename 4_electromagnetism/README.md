@@ -26,7 +26,7 @@
 | 第12回 | 磁場の中を回る粒子 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/12_cyclotron.ipynb) |
 | 第13回 | 電流が作る磁場（ビオ・サバールの法則） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/13_biot_savart.ipynb) |
 | 第14回 | 電流のまわりを一周して磁場を求める（アンペールの法則） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/14_ampere_law.ipynb) |
-| 第15回 | 通してやってみる | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/4_electromagnetism/part1/15_putting_it_together.ipynb) |
 
 ## 第2部「変わる場と電磁波」
 
