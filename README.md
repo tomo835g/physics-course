@@ -45,4 +45,8 @@ Python は、[Python and Beyond](https://github.com/tomo835g/python-and-beyond-c
 
 出典を書けば、授業で配る、自分の分野に合わせて直して使う、などは自由です。
 
-出典の書き方の例：「Tomohiko KONNO『Physics Course』（https://github.com/tomo835g/physics-course 、CC BY 4.0）」
+出典の書き方の例：「紺野友彦（Tomohiko KONNO）『Physics Course』（https://github.com/tomo835g/physics-course 、CC BY 4.0）」
+
+## 作者
+
+紺野友彦（Tomohiko KONNO）

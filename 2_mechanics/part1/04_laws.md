@@ -1,6 +1,6 @@
 # 教材2「力学」第1部 第4回　運動の3つの法則（力と加速度）
 
-作者：Tomohiko KONNO ／ 出典：https://github.com/tomo835g/physics-course ／ ライセンス：文章 CC BY 4.0、コード MIT
+作者：紺野友彦（Tomohiko KONNO） ／ 出典：https://github.com/tomo835g/physics-course ／ ライセンス：文章 CC BY 4.0、コード MIT
 
 分からないところは AI に聞いてみよう（やり方は、この教材の第1回「この教材での AI の使い方」）
 
