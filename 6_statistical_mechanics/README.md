@@ -11,7 +11,7 @@
 | 回 | 内容 | 開く |
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/6_statistical_mechanics/01_ai_in_this_book.ipynb) |
-| 第2回 | 熱力学の要点を急ぎ足で（温度・エントロピー・自由エネルギー） | 準備中 |
+| 第2回 | 熱力学の要点を急ぎ足で（温度・エントロピー・自由エネルギー） | [GitHub で読む](../6_statistical_mechanics/02_thermo_review.md) |
 | 第3回 | 数学：場合の数と確率、大きな数の近似（スターリングの公式） | 準備中 |
 | 第4回 | 粒子の並べ方を数える：エントロピーの正体 | 準備中 |
 | 第5回 | エネルギーの分かれ方（ボルツマン分布） | 準備中 |
