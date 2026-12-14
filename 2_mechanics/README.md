@@ -16,7 +16,7 @@
 | 第2回 | 位置・速度・加速度（数学：微分で動きを表す） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/02_motion.ipynb) |
 | 第3回 | 平面の上の動きとベクトル（投げたボールの軌道、数学：ベクトルを急ぎ足で） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/03_vectors.ipynb) |
 | 第4回 | 運動の3つの法則（力と加速度） | [GitHub で読む](../2_mechanics/part1/04_laws.md) |
-| 第5回 | いろいろな力（重力・垂直抗力・摩擦・ばねの力） | 準備中 |
+| 第5回 | いろいろな力（重力・垂直抗力・摩擦・ばねの力） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part1/05_forces.ipynb) |
 | 第6回 | 運動方程式をコンピュータで解く | 準備中 |
 | 第7回 | 空気の抵抗がある落下（数学：変数分離で解く） | 準備中 |
 | 第8回 | ばねにつけたおもりの振動（単振動） | 準備中 |
