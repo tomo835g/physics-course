@@ -41,7 +41,7 @@
 | 第20回 | 物体の回りにくさ（慣性モーメント） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part2/20_moment_of_inertia.ipynb) |
 | 第21回 | 滑らずに転がる運動（坂を転がる球と円柱） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part2/21_rolling.ipynb) |
 | 第22回 | こまの首振り（歳差運動：トルクが角運動量の向きを変える。難しいので飛ばしてもよい） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part2/22_precession.ipynb) |
-| 第23回 | 通してやってみる | 準備中 |
+| 第23回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/2_mechanics/part2/23_putting_it_together.ipynb) |
 
 ---
 
