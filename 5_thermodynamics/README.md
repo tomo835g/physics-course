@@ -18,7 +18,7 @@
 | 第6回 | 気体の膨らみ方と仕事（等温変化と断熱変化） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/06_isothermal_adiabatic.ipynb) |
 | 第7回 | 熱を仕事に変える（熱機関とカルノーサイクル） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/07_heat_engine.ipynb) |
 | 第8回 | 熱を低い所から高い所へ運ぶ（冷蔵庫とヒートポンプ） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/5_thermodynamics/08_refrigerator_heat_pump.ipynb) |
-| 第9回 | ひとりでには元に戻らない（熱力学第2法則） | 準備中 |
+| 第9回 | ひとりでには元に戻らない（熱力学第2法則） | [GitHub で読む](../5_thermodynamics/09_second_law.md) |
 | 第10回 | エントロピー | 準備中 |
 | 第11回 | 数学：変数が2つ以上の関数と偏微分 | 準備中 |
 | 第12回 | 自由エネルギーと、変化の向き | 準備中 |
