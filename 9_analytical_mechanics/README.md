@@ -19,7 +19,7 @@
 | 第7回 | 対称性があると保存する量がある（ネーターの定理） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/07_noether_theorem.ipynb) |
 | 第8回 | ハミルトニアンとハミルトンの方程式 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/08_hamilton_equations.ipynb) |
 | 第9回 | 位置と運動量の平面で運動を見る（位相空間） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/physics-course/blob/main/9_analytical_mechanics/09_phase_space.ipynb) |
-| 第10回 | 量子力学と統計力学へのつながり | 準備中 |
+| 第10回 | 量子力学と統計力学へのつながり | [GitHub で読む](../9_analytical_mechanics/10_quantum_and_statistical.md) |
 | 第11回 | 通してやってみる | 準備中 |
 
 ---
