@@ -50,3 +50,5 @@ Python は、[Python and Beyond](https://github.com/tomo835g/python-and-beyond-c
 ## 作者
 
 紺野友彦（Tomohiko KONNO）
+
+連絡先：tomo.konno [at] kwansei.ac.jp
