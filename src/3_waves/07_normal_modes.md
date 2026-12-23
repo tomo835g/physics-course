@@ -133,8 +133,8 @@ def draw_arrows(ax, vectors, matrix, colors, title):
     for vec, col in zip(vectors, colors):
         ax.quiver(0, 0, *vec, angles="xy", scale_units="xy", scale=1, color="gray", width=0.008)
         ax.quiver(0, 0, *(matrix @ vec), angles="xy", scale_units="xy", scale=1, color=col, width=0.012)
-    ax.set_xlim(-1, 4.5)
-    ax.set_ylim(-1.5, 4.5)
+    ax.set_xlim(-1, 5.5)
+    ax.set_ylim(-1.5, 5.5)
     ax.set_aspect("equal")
     ax.axhline(0, color="k", lw=0.5)
     ax.axvline(0, color="k", lw=0.5)
@@ -296,7 +296,7 @@ $$
 \mathbf x(t)=\sum_n\Bigl[(\mathbf v_n\cdot\mathbf x_0)\cos\omega_nt+\frac{\mathbf v_n\cdot\mathbf u_0}{\omega_n}\sin\omega_nt\Bigr]\mathbf v_n
 $$
 
-です（$\mathbf x_0$ は最初の位置、$\mathbf u_0$ は最初の速度）。行列で書くと、$V$ の転置 `V.T` を掛けると、各固有ベクトルとの内積が一度に出ます。これを関数にして、`solve_ivp` と比べます。最初の位置は、おもり1が 30 mm、おもり2が 10 mm、最初の速度は、おもり2だけが 20 mm/s の値にします（作った値です）。
+です（$\mathbf x_0$ は最初の位置、$\mathbf u_0$ は最初の速度）。行列で書くと、$V$ の転置 `V.T`（行と列を入れ替えた行列。$V$ の列だった固有ベクトルが、行に並びます）を掛けると、各固有ベクトルとの内積が一度に出ます。これを関数にして、`solve_ivp` と比べます。最初の位置は、おもり1が 30 mm、おもり2が 10 mm、最初の速度は、おもり2だけが 20 mm/s の値にします（作った値です）。
 
 ```python
 def modal_solution(K, x0, u0, t):
@@ -306,6 +306,7 @@ def modal_solution(K, x0, u0, t):
     w_ = np.sqrt(lam_)                       # 各揺れ方の角振動数 [rad/s]
     c = V_.T @ x0                            # 各揺れ方の、最初の位置の成分
     d = (V_.T @ u0) / w_                     # 各揺れ方の、最初の速度の成分（÷ω）
+    # c[:, None] は、c を縦1列に並べ直す書き方。時刻の配列 t と掛けると (揺れ方の数, 時刻の数) の表になる
     q = c[:, None] * np.cos(w_[:, None] * t) + d[:, None] * np.sin(w_[:, None] * t)   # 各揺れ方の単振動
     return V_ @ q                            # 揺れ方の形 v_n を掛けて足す
 
@@ -334,7 +335,7 @@ ax.grid(True)
 plt.show()
 ```
 
-2つの方法の差は $10^{-11}$ m ほどで（`solve_ivp` の許容誤差 `rtol=1e-10` に見合う小ささです）、グラフでは点線が実線に重なって見えます。`solve_ivp` は、時間を細かく区切って少しずつ解く方法で、この方法は**式で一度に解いた結果**です。第5回「外から揺らす振動と共振」や第6回で見たように、`solve_ivp` は `rtol` を小さくするほど正確になるので、式で解いた結果との差が $10^{-11}$ m ほどまで小さくなったことは、2つの計算がどちらも正しいことの確認になります。
+2つの方法の差は $10^{-11}$ m ほどで（`solve_ivp` の許容誤差 `rtol=1e-10` に見合う小ささです）、グラフでは点線が実線に重なって見えます。`solve_ivp` は、時間を細かく区切って少しずつ解く方法で、この方法は**式で一度に解いた結果**です。第6回「2つの振り子をばねでつなぐ（連成振動）」で見たように、`solve_ivp` は `rtol` を小さくするほど正確になるので、式で解いた結果との差が $10^{-11}$ m ほどまで小さくなったことは、2つの計算がどちらも正しいことの確認になります。
 
 この方法の良いところは、おもりが何個になっても同じ手順で解けることです。必要なのは、$K$ を作ることと、`eigh` を1回呼ぶことだけです。
 
@@ -404,6 +405,7 @@ xs = np.linspace(0, N + 1, 200)         # 曲線を描くための細かい位�
 fig, axes = plt.subplots(1, 3, figsize=(12, 3.2), sharey=True)
 for i, ax in enumerate(axes):
     v = V3[:, i] * np.sign(V3[np.argmax(np.abs(V3[:, i])), i])
+    # np.r_[...] は、数や配列を1本の配列につなぐ書き方。両端に壁（ずれ 0）の点を足している
     ax.plot(np.r_[0, j, N + 1], np.r_[0, v, 0], "o-", label="揺れ方の形（固有ベクトル）")
     # 比べる正弦波。大きさは、いちばん大きい成分の位置で合わせる
     wave = np.sin((i + 1) * np.pi * xs / (N + 1))
@@ -470,7 +472,7 @@ plt.show()
 
 ## おもりの質量が違うとき（一般化固有値問題）
 
-おもりの質量が違うと、運動方程式は $M\ddot{\mathbf x}=-K_s\mathbf x$ になります（$M$ は各おもりの質量を対角に並べた行列、$K_s$ はばねの力の行列、単位は N/m）。両辺に $M^{-1}$ を掛けて $\ddot{\mathbf x}=-M^{-1}K_s\mathbf x$ とすると、行列が対称でなくなって `eigh` が使えません。そこで、次の形の固有値問題として直接解きます。
+おもりの質量が違うと、運動方程式は $M\ddot{\mathbf x}=-K_s\mathbf x$ になります（$M$ は各おもりの質量を対角に並べた行列、$K_s$ はばねの力の行列、単位は N/m）。両辺に $M^{-1}$ を掛けて（1行目を $m_1$ で、2行目を $m_2$ で割ることです）$\ddot{\mathbf x}=-M^{-1}K_s\mathbf x$ とすると、行列が対称でなくなって `eigh` が使えません。そこで、次の形の固有値問題として直接解きます。
 
 $$
 K_s\mathbf v=\lambda M\mathbf v,\qquad\lambda=\omega^2
@@ -610,10 +612,10 @@ j4 = np.arange(1, N4 + 1)
 xs4 = np.linspace(0, N4 + 1, 200)
 fig, axes = plt.subplots(1, 4, figsize=(14, 3), sharey=True)
 for i, ax in enumerate(axes):
-    v = V4[:, i] * np.sign(V4[np.argmax(np.abs(V4[:, i])), i])
+    v = V4[:, i] * np.sign(V4[0, i])          # おもり1の成分が正になる向きにそろえる
     ax.plot(np.r_[0, j4, N4 + 1], np.r_[0, v, 0], "o-")
     sine = np.sqrt(2 / (N4 + 1)) * np.sin((i + 1) * np.pi * xs4 / (N4 + 1))
-    ax.plot(xs4, sine * np.sign(sine[np.argmax(np.abs(sine))]), "--", color="gray")
+    ax.plot(xs4, sine, "--", color="gray")
     ax.axhline(0, color="k", lw=0.5)
     ax.set_xlabel("位置 j（0 と 5 が壁）")
     ax.set_title(f"揺れ方 {i + 1}")
@@ -621,6 +623,6 @@ axes[0].set_ylabel("揺れの形")
 plt.show()
 ```
 
-角振動数は 1.2361、2.3511、3.2361、3.8042 rad/s で、公式と一致します。形は、折れ曲がりの数が揺れ方の番号とともに増えていき、正弦波 $\sqrt{2/5}\sin(n\pi j/5)$ の上に乗ります（グラフの点線）。
+角振動数は 1.2361、2.3511、3.2361、3.8042 rad/s で、公式と一致します。形は、折れ曲がりの数が揺れ方の番号とともに増えていき、正弦波 $\sqrt{2/5}\sin(n\pi j/5)$ の上に乗ります（グラフの破線）。正弦波は、$j=1$ での値 $\sin(n\pi/5)$ がどの $n$ でも正なので、固有ベクトルのほうも、おもり1の成分が正になる向きにそろえて重ねました。
 
 次の回：第8回「たくさんのおもりをつなぐと波になる」
