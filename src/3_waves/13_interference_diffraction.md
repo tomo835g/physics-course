@@ -85,8 +85,9 @@ fig, axes = plt.subplots(1, 2, figsize=(12, 5.2))
 im0 = axes[0].pcolormesh(Xg, Yg, snapshot, cmap="RdBu_r", vmin=-1.2, vmax=1.2, shading="auto")
 axes[0].set_title("ある瞬間の水面の高さ（赤：山、青：谷）")
 im1 = axes[1].pcolormesh(Xg, Yg, intensity, cmap="viridis", vmin=0, vmax=1, shading="auto")
-axes[1].contour(Xg, Yg, r2 - r1, levels=np.arange(-3, 3.1, 1), colors="w", linewidths=0.6, linestyles="--")
-axes[1].set_title("強度（明るい：強め合う）、白い破線は Δ = mλ")
+m_top = int(d / lam)                               # Δ は最大でも d なので、m は d/λ まで
+axes[1].contour(Xg, Yg, r2 - r1, levels=np.arange(-m_top, m_top + 1) * lam, colors="r", linewidths=1.0, linestyles="--")
+axes[1].set_title("強度（明るい：強め合う）、赤い破線は Δ = mλ")
 for ax in axes:
     ax.plot([-d / 2, d / 2], [0, 0], "ko", markersize=4)   # 波源
     ax.set_xlabel("x [λ]")
@@ -97,25 +98,27 @@ plt.tight_layout()
 plt.show()
 ```
 
-左の図は、ある瞬間の水面の高さです。右の図は、波を時間で平均した明るさ（強度）で、**明るい線と暗い線が、2つの波源の間から外側へ、放射状に伸びています**（正確には双曲線で、遠くではまっすぐな放射状の線に近づきます）。白い破線は $\Delta=m\lambda$ になる線で、明るい線とぴったり重なっています。
+左の図は、ある瞬間の水面の高さです。右の図は、波を時間で平均した明るさ（強度）で、**明るい線と暗い線が、2つの波源の間から外側へ、放射状に伸びています**（正確には双曲線で、遠くではまっすぐな放射状の線に近づきます）。赤い破線は $\Delta=m\lambda$ になる線で、明るい線とぴったり重なっています（$m=\pm3$ の線は、$x$ 軸の上の、波源より外側の部分です。$\Delta$ がちょうど最大値 $d$ になる所なので、計算の丸め誤差で、途切れて見えることがあります）。
 
 遠くでは、2つの波源からの距離の差は、波源の間隔 $d$ と、向き $\theta$（$y$ 軸から測った角度）で $\Delta\approx d\sin\theta$ になります。強め合う向きは $d\sin\theta=m\lambda$ です。今の $d=3\lambda$ なら、どの向きに明るい線が伸びるかを計算します。
 
 ```python
-for m in range(0, 4):
+for m in range(0, 10):
     s = m * lam / d                    # sinθ = mλ/d
-    print(f"m = {m}：sinθ = {s:.3f} → θ = {np.degrees(np.arcsin(s)):5.1f}°")
+    if s <= 1:                         # sinθ が 1 を超える m には、向きが無い
+        print(f"m = {m}：sinθ = {s:.3f} → θ = {np.degrees(np.arcsin(s)):5.1f}°")
 print("弱め合う向き（Δ = (m+1/2)λ）：")
-for m in range(0, 3):
+for m in range(0, 10):
     s = (m + 0.5) * lam / d
-    print(f"m = {m}+1/2：θ = {np.degrees(np.arcsin(s)):5.1f}°")
+    if s <= 1:
+        print(f"m = {m}+1/2：θ = {np.degrees(np.arcsin(s)):5.1f}°")
 ```
 
 明るい線の向きは、真正面（0°）と、約 ±19.5°、±41.8°、そして波源をつなぐ線の向き（±90°）です。図の右半分の明るい線の数と向きが合っているか、見比べてください。波源の間隔が波長の 3 倍なので、$\sin\theta=m\lambda/d$ を満たす整数 $m$ は $-3$ から $3$ までの 7 つしかなく、それより外側に明るい線はありません。**間隔 $d$ が波長 $\lambda$ より小さいと、$m=\pm1$ すら無く、真正面しか明るくなりません。**
 
 ### やってみよう
 
-`d = 3.0` を `d = 1.0`、`d = 6.0` に変えて、図の明るい線の数がどう変わるかを見ましょう。予想（$m\lambda/d\le1$ を満たす $m$ の数）と合っていますか。
+`d = 3.0` を `d = 1.0`、`d = 6.0` に変えて、図の明るい線の数がどう変わるかを見ましょう。予想（$|m|\lambda/d\le1$ を満たす整数 $m$ の数。負の $m$ も数えます）と合っていますか。
 
 ## ヤングの2つのすき間
 
@@ -221,7 +224,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-2つの計算が一致します（差は計算の丸め誤差の大きさ）。図では、$\Delta y=2.6$ mm ごとに、同じ強さの明るい点が並びます。
+2つの計算は、$10^{-7}$ ほどの差で一致します（この差は、$\cos^2$ の式が、道のりの差を $\Delta\approx d\sin\theta$ と近似しているために残る分です。$L\gg d$ なので、とても小さくなっています）。図では、$\Delta y=2.6$ mm ごとに、同じ強さの明るい点が並びます。
 
 **複素数で足す利点**は、$\cos$ の足し算（$\cos a+\cos b$ を積に直す公式）を覚えなくても、$|1+e^{i\delta}|^2$ という1行で強度が出ることです。すき間が3つ、10 個と増えても、$\sum e^{i\delta_n}$ を計算して絶対値の2乗を取るだけです。後の節で、この足し算を何度も使います。
 
@@ -245,7 +248,7 @@ def single_slit_formula(sin_theta, a, lam):
     return np.sinc(a * sin_theta / lam) ** 2
 
 a_s = 5 * lam_red                                  # すき間の幅 = 波長の 5 倍（3.25 μm）
-s = np.linspace(-0.5, 0.5, 1001)                   # sinθ
+s = np.linspace(-1, 1, 2001)                       # sinθ（全部の向き）
 I_sum = single_slit_sum(s, a_s, lam_red)
 I_form = single_slit_formula(s, a_s, lam_red)
 print(f"足し算と (sinβ/β)^2 の最大の差 = {np.max(np.abs(I_sum - I_form)):.2e}")
@@ -254,11 +257,12 @@ fig, ax = plt.subplots(figsize=(9, 3.2))
 ax.plot(s, I_sum, label="すき間の中の点を足す")
 ax.plot(s, I_form, "--", label="(sinβ/β)²")
 for m in [1, 2, 3]:
-    ax.axvline(m * lam_red / a_s, color="gray", lw=0.5)     # 暗い所の予想
-    ax.axvline(-m * lam_red / a_s, color="gray", lw=0.5)
+    if m * lam_red / a_s <= 1:                              # sinθ が 1 を超える m には、向きが無い
+        ax.axvline(m * lam_red / a_s, color="gray", lw=0.5)     # 暗い所の予想
+        ax.axvline(-m * lam_red / a_s, color="gray", lw=0.5)
 ax.set_xlabel("sinθ")
 ax.set_ylabel("相対強度")
-ax.set_title("1つのすき間の回折（幅 a = 5λ）。灰色の線は sinθ = mλ/a")
+ax.set_title(f"1つのすき間の回折（幅 a = {a_s / lam_red:.3g}λ）。灰色の線は sinθ = mλ/a")
 ax.legend()
 plt.tight_layout()
 plt.show()
@@ -368,14 +372,15 @@ for ax, N in zip(axes, [2, 3, 5, 20]):
     ax.plot(s, grating_intensity(s, N, d_g, lam_red), lw=0.8)
     ax.set_ylabel(f"N = {N}")
 axes[-1].set_xlabel("sinθ")
-axes[0].set_title("すき間の数 N を増やす（間隔 d = 3λ）。主極大は sinθ = mλ/d")
+axes[0].set_title(f"すき間の数 N を増やす（間隔 d = {d_g / lam_red:.3g}λ）。主極大は sinθ = mλ/d")
 plt.tight_layout()
 plt.show()
 
-print("主極大の位置 sinθ = mλ/d：", [round(m / 3, 3) for m in range(-2, 3)])
+print("主極大の位置 sinθ = mλ/d（図の範囲 |sinθ| < 0.7）：",
+      [round(m * lam_red / d_g, 3) for m in range(-5, 6) if abs(m * lam_red / d_g) < 0.7])
 print("主極大の隣の最初の暗い所までの距離（sinθ）= λ/(N d)：")
 for N in [2, 5, 20, 100, 1000]:
-    print(f"  N = {N:5d}：{1 / (N * 3):.5f}")
+    print(f"  N = {N:5d}：{lam_red / (N * d_g):.5f}")
 ```
 
 主極大（明るい線）の位置は、$N$ によらず $d\sin\theta=m\lambda$ で、**$N$ を増やしても同じ**です。変わるのは線の鋭さで、主極大のすぐ隣で強度が 0 になる所までの距離は $\lambda/(Nd)$（sin の値で）と、$N$ に反比例して狭くなります。主極大のあいだには、小さな山（副極大）が $N-2$ 個できますが、$N$ が大きいとほとんど見えなくなります。直感的には、$N$ が大きいと、少しでも位相がずれると、$N$ 本の波がばらばらの向きの矢印（複素平面で）になって、ほぼ消えてしまうからです。
@@ -384,7 +389,7 @@ for N in [2, 5, 20, 100, 1000]:
 
 ### やってみよう
 
-`d_g = 3 * lam_red` を `1.5 * lam_red` に変えると、主極大は何本になりますか（$|m\lambda/d|\le1$ を満たす $m$ の数）。`N` を 50 にして線の鋭さも見ましょう。
+`d_g = 3 * lam_red` を `1.5 * lam_red` に変えると、主極大は何本になりますか（$|m\lambda/d|\le1$ を満たす $m$ の数）。`[2, 3, 5, 20]` の 20 を 50 に変えて、線の鋭さも見ましょう。
 
 ## 実例：身のまわりの干渉と回折
 
