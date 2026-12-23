@@ -95,9 +95,9 @@ ax.grid(True)
 plt.show()
 ```
 
-グラフの青い線（位置）は、はじめは過渡の揺れが重なって不規則ですが、数秒たつと一定の振幅の規則的な揺れになります。点線は力を $k$ で割って mm にしたもので、位置と同じ角振動数 $\omega=8\ \mathrm{rad/s}$ で振れています（点線の振幅は 20 mm）。
+グラフの青い線（位置）は、はじめは過渡の揺れが重なって不規則ですが、数秒たつと一定の振幅の規則的な揺れになります。破線は力を $k$ で割って mm にしたもので、位置と同じ角振動数 $\omega=8\ \mathrm{rad/s}$ で振れています（破線の振幅は 20 mm）。
 
-はじめの揺れが複雑なのは、運動方程式の解が「**自分の振動**」と「**外から揺らされた振動**」の和になっているからです。右辺を 0 とした式（第4回「だんだん弱まる振動（減衰振動）」の式）の解は、減衰の $e^{-\gamma t}$ で必ず消えます。この消えていく部分を**過渡**といいます。消えたあとに残る、力の角振動数 $\omega$ で揺れ続ける解を**定常解**（定常状態）といいます。以下で、定常解を式で求めます。その前に、過渡が $e^{-\gamma t}$ ほどの速さで消えていくことを、あとで求める定常解との差で確かめておきます。
+はじめの揺れが複雑なのは、運動方程式の解が「**自分の振動**」と「**外から揺らされた振動**」の和になっているからです。右辺を 0 とした式（第4回「だんだん弱まる振動（減衰振動）」の式）の解は、減衰の $e^{-\gamma t}$ で必ず消えます。この消えていく部分を**過渡**といいます。消えたあとに残る、力の角振動数 $\omega$ で揺れ続ける解を**定常解**（定常状態）といいます。次の節で、まず定常解を式で求めます。そのあと、`solve_ivp` の解と定常解の差（これが過渡です）をとって、過渡が $e^{-\gamma t}$ ほどの速さで消えていくことを確かめます。
 
 ## 定常解を複素数で求める
 
@@ -142,7 +142,7 @@ residual = sp.diff(z_s, t_s, 2) + 2 * g_s * sp.diff(z_s, t_s) + w0_s**2 * z_s - 
 print("運動方程式に入れた残り =", sp.simplify(residual))
 ```
 
-0 になりました。次に、数値で解いた `solve_ivp` の結果と比べます。上の過渡の差が消えていくようすと、十分たったあとの振幅と位相の遅れを、公式と比べます。
+0 になりました。次に、数値で解いた `solve_ivp` の結果と比べます。まず、解と定常解の差（過渡）が消えていくようすを見ます。次に、十分たったあとの振幅と位相の遅れを、公式と比べます。
 
 ```python
 def X_complex(omega, gamma):
@@ -162,6 +162,7 @@ for t_start in range(0, 12, 2):
     print(f"  t = {t_start:2d}〜{t_start + 1:2d} s：{np.max(np.abs(diff[mask])) * 1000:9.4f} mm（e^(-γt) = {np.exp(-gamma * t_start):.4f}）")
 
 # 十分たった 10〜12 s の解に a cos(ωt) + c sin(ωt) を最小二乗法であてはめて、振幅と位相の遅れを求める
+# （最小二乗法：ずれの 2 乗の合計がいちばん小さくなるように a と c を選ぶ方法。np.linalg.lstsq がその計算をする）
 late = t >= 10
 A_mat = np.column_stack([np.cos(omega * t[late]), np.sin(omega * t[late])])
 (a_c, c_s), *_ = np.linalg.lstsq(A_mat, x[late], rcond=None)
@@ -184,7 +185,7 @@ plt.show()
 
 ### やってみよう
 
-`omega = 8.0` を 12.0 に変えて、グラフと、最後に出る数値を比べましょう。位置は力より約何度遅れますか（ヒント：$\omega>\omega_0$ なので 90° より大きい遅れになります）。
+`solve_ivp` で解いたセルの `b, omega = 1.0, 8.0` の 8.0 を 12.0 に変えて動かし、続けて、すぐ上の公式と比べるセルも動かし直しましょう。グラフと、出てくる振幅・遅れの数値は、8.0 のときとどう違いますか。位置は力より約何度遅れますか（ヒント：$\omega>\omega_0$ なので 90° より大きい遅れになります）。
 
 ## 振幅と位相の遅れ：揺らす振動数と減衰の強さで変わる
 
@@ -202,7 +203,7 @@ for b_ in b_list:
 axes[0].axvline(omega0, color="gray", ls=":")
 axes[0].set_xlabel("揺らす角振動数 ω [rad/s]")
 axes[0].set_ylabel("振幅 |X| [mm]")
-axes[0].legend()
+axes[0].legend(loc="upper left", fontsize=7)
 axes[0].grid(True)
 axes[1].axvline(omega0, color="gray", ls=":")
 axes[1].set_yticks([0, 45, 90, 135, 180])
@@ -299,7 +300,7 @@ for b_ in [0.1, 0.5, 1.0, 2.0, 4.0]:
     amp = np.abs(X_complex(omega_fine, g_))
     power = 0.5 * b_ * omega_fine**2 * amp**2        # 平均の仕事率（減衰で失う分）[W]
     half_p = omega_fine[power >= power.max() / 2]
-    print(f"  {b_:5.1f}  {omega0 / (2 * g_):10.2f}  {half_p[-1] - half_p[0]:18.3f}  {2 * g_:9.2f}")
+    print(f"  {b_:5.2f}  {omega0 / (2 * g_):10.2f}  {half_p[-1] - half_p[0]:18.3f}  {2 * g_:9.2f}")
 ```
 
 仕事率の半値幅は、どの $b$ でも $2\gamma$ に一致します（$b=4$ のように $Q$ が小さくても）。一方、振幅 $|X|$ の山で「ピークの $1/\sqrt2$ になる幅」を測ると、$Q$ が大きいときはほぼ $2\gamma$ ですが、$Q$ が小さいとずれます（$b=4$ では $\omega=0$ の振幅 20 mm がすでにピーク 27 mm の $1/\sqrt2$ より大きく、山の左側の端が決まりません）。$Q$ の定め方には、ほかにも「1 周期で失うエネルギーの割合」や「振幅の山の幅」を使うものがあり、$Q$ が小さいと値が違うので、ほかの本と比べるときはどの定め方かを確かめましょう（第4回「だんだん弱まる振動（減衰振動）」と同じ注意です）。
@@ -370,7 +371,7 @@ fig, axes = plt.subplots(1, 3, figsize=(13, 3.8), sharex=True)
 
 t, x, v = solve_driven(0.0, w0_val, t_end)
 exact = F0 / (2 * m_val * w0_val) * t * np.sin(w0_val * t)
-print(f"b = 0：数値と公式 (F0/2mω0) t sin ω0 t の差の最大値 = {np.max(np.abs(x - exact)):.1e} m、30 s での振幅 = {F0 / (2 * m_val * w0_val) * 30:.2f} m")
+print(f"b = 0：数値と公式 (F0/2mω0) t sin ω0 t の差の最大値 = {np.max(np.abs(x - exact)):.1e} m、{t_end:.0f} s での振幅 = {F0 / (2 * m_val * w0_val) * t_end:.2f} m")
 axes[0].plot(t, x, lw=0.6)
 axes[0].plot(t, F0 / (2 * m_val * w0_val) * t, "k:", lw=1)
 axes[0].plot(t, -F0 / (2 * m_val * w0_val) * t, "k:", lw=1)
@@ -385,7 +386,7 @@ for ax, b_ in zip(axes[1:], [0.2, 1.0]):
     ax.axhline(-steady_amp, color="r", ls="--", lw=1)
     ax.plot(t, F0 / (2 * m_val * w0_val) * t, "k:", lw=1)
     ax.set_title(f"b = {b_} kg/s（定常の振幅 {steady_amp:.2f} m）")
-    print(f"b = {b_}：30 s 後の最後の 1 秒の振幅 = {np.max(np.abs(x[t > 29])):.4f} m、定常の公式 = {steady_amp:.4f} m")
+    print(f"b = {b_}：{t_end:.0f} s 間の最後の 1 秒の振幅 = {np.max(np.abs(x[t > t_end - 1])):.4f} m、定常の公式 = {steady_amp:.4f} m")
 
 for ax in axes:
     ax.set_xlabel("時間 t [s]")
