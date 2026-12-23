@@ -381,7 +381,7 @@ $$
 \frac{C_{\text{振動}}}{R} = \frac{x^2e^x}{(e^x - 1)^2}, \qquad x = \frac{\theta_{\text{振動}}}{T}
 $$
 
-で、どれだけ効いているかを見ます。振動のかたまり $\theta_{\text{振動}} = hc\tilde\nu/k_B$ は、窒素が $\tilde\nu = 2330\ \mathrm{cm^{-1}}$（第6回と同じ値）、酸素が $1556\ \mathrm{cm^{-1}}$（よく知られた値）から出します。
+で、どれだけ効いているかを見ます。振動のかたまり $\theta_{\text{振動}} = hc\tilde\nu/k_B$（$\tilde\nu$ は、振動数を $1/$波長 の形で表した波数）は、窒素が $\tilde\nu = 2330\ \mathrm{cm^{-1}}$（第6回と同じ値）、酸素が $1556\ \mathrm{cm^{-1}}$（よく知られた値）から出します。
 
 ```python
 def C_vib_over_R(T, theta):
