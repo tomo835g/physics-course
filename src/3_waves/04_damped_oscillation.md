@@ -338,6 +338,7 @@ $$
 
 ```python
 b = 2.0
+gamma_b = b / (2 * m_val)   # この b での γ [1/s]
 t_fine = np.linspace(0, 3, 30001)
 sol = solve_ivp(damped_rhs, [0, 3], [x0, 0.0], args=(b,), t_eval=t_fine, rtol=1e-10, atol=1e-12)
 x_n, v_n = sol.y
@@ -352,7 +353,7 @@ print(f"E(0) - E(t) と ∫ b v² dt の差の最大値 = {np.max(np.abs(E[0] - 
 
 fig, ax = plt.subplots(figsize=(8, 4))
 ax.semilogy(t_fine, E, label="力学的エネルギー E")
-ax.semilogy(t_fine, E[0] * np.exp(-2 * gamma_w * t_fine), "k:", label="$E(0)e^{-2\\gamma t}$")
+ax.semilogy(t_fine, E[0] * np.exp(-2 * gamma_b * t_fine), "k:", label="$E(0)e^{-2\\gamma t}$")
 ax.set_xlabel("時間 t [s]")
 ax.set_ylabel("エネルギー E [J]（縦軸は対数）")
 ax.legend()
@@ -563,7 +564,7 @@ for label, b in [("0.5 b_c", 0.5 * bc_3), ("b_c", bc_3), ("2 b_c", 2 * bc_3)]:
     print(f"b = {label:7s}（{b:5.1f} kg/s）：落ち着くまで {t3[outside[-1]]:.3f} s")
 ```
 
-$b_c=2\sqrt{2\times800}=80\ \mathrm{kg/s}$ です。落ち着くまでの時間は、$0.5b_c$（40 kg/s）で約 0.40 s、$b_c$（80 kg/s）で約 0.29 s、$2b_c$（160 kg/s）で約 0.74 s で、この 3 つでは臨界減衰が最も速く落ち着きます。$0.5b_c$ は 1 度行き過ぎて振れ戻り、$2b_c$ は抵抗が強すぎてゆっくり戻ります。
+$b_c=2\sqrt{2\times800}=80\ \mathrm{kg/s}$ です。落ち着くまでの時間は、$0.5b_c$（40 kg/s）で約 0.40 s、$b_c$（80 kg/s）で約 0.29 s、$2b_c$（160 kg/s）で約 0.74 s で、この 3 つでは臨界減衰が最も速く落ち着きます。$0.5b_c$ は反対側へ $x_0$ の 16 % ほど行き過ぎ、振れ戻ったときも 2 % の帯を少しはみ出すので、そのぶん遅くなります。$2b_c$ は抵抗が強すぎてゆっくり戻ります。
 
 ### 例題4の解答
 
