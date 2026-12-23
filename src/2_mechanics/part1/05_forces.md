@@ -70,7 +70,7 @@ $$m a_y = N - mg = 0 \quad\Longrightarrow\quad N = mg$$
 
 水平でない面（斜面）の上では、垂直抗力は斜めになります。斜面の上の物体を考えるときは、座標軸を、**斜面に沿う向き**と**斜面に垂直な向き**にとると、見通しがよくなります。
 
-水平面と斜面のなす角を $\theta$ とします。重力 $\vec{W} = (0, -mg)$ を、斜面に沿って下る成分と、斜面に垂直に面へ向かう成分に分けると、次のようになります（図の直角三角形で、角 $\theta$ が重力の向きと斜面に垂直な向きの間にも現れることを使います）。
+水平面と斜面のなす角を $\theta$ とします。重力 $\vec{W} = (0, -mg)$ を、斜面に沿って下る成分と、斜面に垂直に面へ向かう成分に分けます。斜面を水平から $\theta$ だけ傾けると、斜面に垂直な向きも、鉛直の向きから同じ $\theta$ だけ傾きます。そのため、重力の向きと、斜面に垂直な向きの間の角も $\theta$ です。重力の矢印（長さ $mg$）を斜辺とする直角三角形で考えると、次のようになります（あとでコードで図を描きます）。
 
 - 斜面に沿って下向きの成分：$mg\sin\theta$
 - 斜面に垂直で、面へ向かう成分：$mg\cos\theta$
@@ -114,7 +114,7 @@ print("重力 + 垂直抗力 =", np.round(W + N, 3), "N（斜面に沿う力だ�
 2つの成分の和が重力 $(0, -19.6)\ \mathrm{N}$ に戻ることと、重力と垂直抗力を足すと斜面に沿った向きの力だけが残ることが、数で確かめられました。図にしてみます。
 
 ```python
-fig, ax = plt.subplots(figsize=(7, 5))
+fig, ax = plt.subplots(figsize=(7, 6))
 
 L = 6.0
 ax.plot([0, L * np.cos(theta), L * np.cos(theta), 0], [0, L * np.sin(theta), 0, 0], "k-")  # 斜面（三角形）
@@ -134,7 +134,7 @@ arrow(W_perp, "C3", "mg cosθ（斜面に垂直）")
 ax.plot(*center, "ko")
 
 ax.set_xlim(-1, 7)
-ax.set_ylim(-3, 4)
+ax.set_ylim(-3, 5)
 ax.set_aspect("equal")
 ax.set_xlabel("x [m]")
 ax.set_ylabel("y [m]")
@@ -241,7 +241,7 @@ $$f = mg\sin\theta$$
 
 $$mg\sin\theta \leq \mu mg\cos\theta \quad\Longleftrightarrow\quad \tan\theta \leq \mu$$
 
-です。両辺の $mg$ が消えるので、**滑り出す角度は、質量によらず**、$\tan\theta = \mu$ で決まります。この角度 $\theta_c = \arctan\mu$ を、**摩擦角**といいます。
+です。両辺の $mg$ が消えるので、**滑り出す角度は、質量によらず**、$\tan\theta = \mu$ で決まります。この角度 $\theta_c = \arctan\mu$（$\arctan$ は、$\tan$ の値から元の角度を求める関数）を、**摩擦角**といいます。
 
 斜面を傾けて、物体が滑り出す角度を測れば、静止摩擦係数 $\mu$ が求められる、ということでもあります（斜面を傾けるだけで測れる、簡単な測り方です）。角度を変えたとき、「必要な静止摩擦力」と「出せる最大値」がどう変わるかを、グラフで見てみましょう。
 
@@ -475,7 +475,7 @@ print("mg cosθ =", round(m * g * np.cos(theta), 2), "N")
 print("垂直抗力 N =", round(m * g * np.cos(theta), 2), "N")
 ```
 
-$mg = 49\ \mathrm{N}$ で、斜面に沿う成分は約 $16.76\ \mathrm{N}$、垂直な成分は約 $46.05\ \mathrm{N}$ です。垂直抗力は、垂直な成分とつりあうので $N \approx 46.05\ \mathrm{N}$（$mg = 49\ \mathrm{N}$ より小さい）です。
+$mg = 49\ \mathrm{N}$ で、斜面に沿う成分は約 $16.76\ \mathrm{N}$、垂直な成分は約 $46.04\ \mathrm{N}$ です。垂直抗力は、垂直な成分とつりあうので $N \approx 46.04\ \mathrm{N}$（$mg = 49\ \mathrm{N}$ より小さい）です。
 
 ### 問2の解答
 
