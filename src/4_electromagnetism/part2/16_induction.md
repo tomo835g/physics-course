@@ -220,6 +220,7 @@ print(f"起電力の最小 {emf[i_min] * 1e3:.1f} mV（t = {t[i_min] * 1e3:.0f} 
 t_s, v_s = sp.symbols("t v", real=True)
 emf_s = -N_coil * sp.diff(Phi_s.subs(z_s, v_s * t_s), t_s)     # 式で微分した起電力
 print("式の起電力：", sp.simplify(emf_s))
+# sp.lambdify は、SymPy の式を、数の配列を入れて計算できる関数に変える
 emf_exact = sp.lambdify(t_s, emf_s.subs({mu_s: mu_0, m_s: m_mag, a_s: a, v_s: v_mag}), "numpy")
 
 for dt in [1e-2, 5e-3, 1e-3, 1e-4]:
@@ -356,6 +357,7 @@ def loop_integral(field, path):
     """閉じた道 path（頂点の並び、形 (K+1, 3)、最後は最初と同じ点）に沿った、field の線積分"""
     dl = path[1:] - path[:-1]
     mid = 0.5 * (path[1:] + path[:-1])
+    # np.einsum("ij,ij->i", A, B) は、A と B の行ごとの内積（ここでは線分ごとの E·dl）
     return np.sum(np.einsum("ij,ij->i", field(mid), dl))
 
 
