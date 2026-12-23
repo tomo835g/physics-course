@@ -250,6 +250,7 @@ def spring_hard(t, state, k, m, k3):
 
 def measure_period(rhs, args, amplitude):
     """位置 amplitude から静かに放し、x が 0 を下から上へ横切る時刻の間隔を周期として返す"""
+    # solve_ivp は args の値（k, m など）をイベントの関数にも渡すので、*a でまとめて受け取る
     def cross(t, state, *a):
         return state[0]
     cross.direction = 1      # 下から上へ横切るときだけ
