@@ -203,7 +203,7 @@ print(sp.series(E_expr, v, 0, 6))
 
 ### 近似はどれくらい合うのか
 
-運動エネルギーの本当の値（$K = (\gamma - 1)mc^2$）と、高校の式（$\tfrac{1}{2}mv^2$）の比を、速さを変えて見ます。$\gamma - 1$ は、$v$ が小さいと、ほぼ同じ数どうしの引き算になり、コンピュータの計算で桁が失われます。そこで、同じ値を $\gamma - 1 = \dfrac{\gamma^2 \beta^2}{\gamma + 1}$（$\beta = v/c$）と書き換えた式で計算します（右辺を通分すると、元の式に戻ります）。
+運動エネルギーの本当の値（$K = (\gamma - 1)mc^2$）と、高校の式（$\tfrac{1}{2}mv^2$）の比を、速さを変えて見ます。$\gamma - 1$ は、$v$ が小さいと、ほぼ同じ数どうしの引き算になり、コンピュータの計算で桁が失われます。そこで、同じ値を $\gamma - 1 = \dfrac{\gamma^2 \beta^2}{\gamma + 1}$（$\beta = v/c$）と書き換えた式で計算します（$\gamma^2\beta^2 = \gamma^2 - 1 = (\gamma - 1)(\gamma + 1)$ なので、右辺は $\gamma - 1$ に戻ります）。
 
 ```python
 def kinetic_over_mc2(b):
@@ -329,7 +329,7 @@ fig, ax = plt.subplots(figsize=(7, 4.5))
 ax.plot(K_grid, v_classical, "--", label="高校の式（$K=\\frac{1}{2}mv^2$）")
 ax.plot(K_grid, v_rel, label="相対論の式（$K=(\\gamma-1)mc^2$）")
 ax.axhline(1, color="goldenrod", lw=2)
-ax.text(3.5, 1.05, "光の速さ c", color="goldenrod")
+ax.text(0.7 * K_grid[-1], 1.05, "光の速さ c", color="goldenrod")
 ax.set_xlabel("電子の運動エネルギー K [MeV]")
 ax.set_ylabel("速さ v/c（単位なし）")
 ax.set_ylim(0, 2.2)
@@ -437,7 +437,7 @@ K_plane = 0.5 * 1.0 * v_plane**2
 print("（2）K =", K_plane, "J、mc² =", 1.0 * c_light**2, "J、K/(mc²) =", K_plane / c_light**2)
 ```
 
-（1）$\gamma - 1 \approx v^2/(2c^2) \approx 3.5 \times 10^{-13}$ です。（2）$K = \tfrac{1}{2} \times 1 \times 250^2 \approx 3.1 \times 10^4\ \mathrm{J}$、静止エネルギーは $mc^2 \approx 9.0 \times 10^{16}\ \mathrm{J}$ で、$K/(mc^2) \approx 3.5 \times 10^{-13}$ です。（1）と（2）が一致するのは、$K/(mc^2) = \gamma - 1$ だからです。ふつうの運動のエネルギーは、静止エネルギーに比べて、とても小さいのです。
+（1）$\gamma - 1 \approx v^2/(2c^2) \approx 3.5 \times 10^{-13}$ です。（2）$K = \tfrac{1}{2} \times 1 \times 250^2 \approx 3.1 \times 10^4\ \mathrm{J}$、静止エネルギーは $mc^2 \approx 9.0 \times 10^{16}\ \mathrm{J}$ で、$K/(mc^2) \approx 3.5 \times 10^{-13}$、つまり約 $2.9 \times 10^{12}$ 分の1（約3兆分の1）です。（1）と（2）が一致するのは、$K/(mc^2) = \gamma - 1$ だからです。ふつうの運動のエネルギーは、静止エネルギーに比べて、とても小さいのです。
 
 ### 問3の解答
 
