@@ -38,7 +38,7 @@ jupyter:
 
 - 斜面：A から B へ、まっすぐ
 - L字：A から真横に動いて、そこから真上に持ち上げる
-- 曲がった道：途中で $3\ \mathrm{m}$ の高さまで上がり、くねくね動きながら B に着く
+- 曲がった道：途中で $4\ \mathrm{m}$ 近くの高さまで上がり、くねくね動きながら B に着く
 
 ```python
 !pip install matplotlib-fontja
@@ -58,7 +58,7 @@ n = 2000
 s = np.linspace(0.0, 1.0, n + 1)        # 道筋のどこにいるか（0 から 1）
 
 # 道筋1：斜面（まっすぐ）
-path_slope = A + np.outer(s, B - A)
+path_slope = A + np.outer(s, B - A)     # np.outer：s の各値 × (B - A) を1行ずつ並べた表（各行が x, y）
 # 道筋2：L字（先に横、次に縦）
 path_L = np.concatenate([
     np.column_stack([np.linspace(A[0], B[0], n // 2 + 1), np.full(n // 2 + 1, A[1])]),
@@ -71,7 +71,7 @@ def work_of_gravity(path):
     """道筋に沿って、重力 (0, -mg) と各区間の変位の内積を足す [J]"""
     force = np.array([0.0, -m * g])
     steps = np.diff(path, axis=0)         # 各区間の変位ベクトル [m]
-    return np.sum(steps @ force)
+    return np.sum(steps @ force)          # @ は行ごとの内積（各区間の F・Δr）
 
 for name, path in [("斜面", path_slope), ("L字", path_L), ("曲がった道", path_curve)]:
     print(name, "：重力のする仕事", round(work_of_gravity(path), 3), "J")
@@ -199,7 +199,7 @@ def work_of_friction(path):
     """各区間で、摩擦力（動く向きと逆向き、大きさ一定）と変位の内積を足す [J]"""
     steps = np.diff(path, axis=0)
     lengths = np.linalg.norm(steps, axis=1)
-    directions = steps / lengths[:, None]               # 動く向きの単位ベクトル
+    directions = steps / lengths[:, None]               # 動く向きの単位ベクトル（[:, None] は、各行をその行の長さで割るための形の変更）
     forces = -f_fric * directions                       # 摩擦力 [N]（動く向きと逆）
     return np.sum(np.sum(forces * steps, axis=1))
 
@@ -213,7 +213,7 @@ print("半円の長さ π×2 m による仕事 -f×(π×2) =", round(-f_fric * n
 整理します。
 
 - 保存力：重力、ばねの力（第13回「万有引力と惑星の動き」に出てくる万有引力もそうです）。位置エネルギーが決まる
-- 保存力でない力：摩擦、空気の抵抗など。道のりが長いほど（動く向きと逆に働き続けるので）仕事が大きくなる
+- 保存力でない力：摩擦、空気の抵抗など。動く向きと逆に働き続けるので、道のりが長いほど、負の仕事が積み重なる
 - 仕事をしない力：垂直抗力、振り子のひもの張力のように、動く向きに垂直に働く力は、常に仕事が $0$ です（第9回）
 
 ## 力学的エネルギーの保存
@@ -272,7 +272,7 @@ print("一番低い所（高さ", round(height[i_low], 1), "m）の速さ:", rou
 
 ### やってみよう
 
-`h0` を $30\ \mathrm{m}$ にしたら、最低点での速さはどうなるでしょうか。式から予想してから確かめましょう。
+出発点の高さを $50\ \mathrm{m}$ にしたら、最低点での速さはどうなるでしょうか。式から予想してから確かめましょう。コースの形も合わせて変える必要があるので、`h0` を `50.0` に、`track_height` の中の `39.0` を `49.0` に、両方変えます（出発点の高さは $49 + 1 = 50\ \mathrm{m}$ になります）。
 
 ## 例：振り子の一番下での速さ
 
