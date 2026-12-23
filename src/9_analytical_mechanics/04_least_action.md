@@ -197,7 +197,7 @@ $$
 S[y_0 + \varepsilon\eta] = S[y_0] + \varepsilon \int \big(m\dot{y}_0\dot{\eta} - mg\eta\big)\,dt + \frac{\varepsilon^2}{2}\int m\dot{\eta}^2\,dt
 $$
 
-です。真ん中の項は、実際の道では 0 になります（次の「オイラー・ラグランジュの方程式」の節で、なぜ 0 になるかが分かります）。最後の項は、$\eta = \sin(\pi t/t_1)$ なら $\dfrac{m\pi^2}{4 t_1}\varepsilon^2 \approx 0.123\,\varepsilon^2$ で、表と合います。この項は $\dot{\eta}^2 \geq 0$ の積分なので、**どんなずらし方でも、どんなに長い時間でも正** です。だから、一様な重力の中のボールでは、実際の道で作用は本当に最小になります。
+です。真ん中の項は、実際の道では 0 になります（後の「オイラー・ラグランジュの方程式から、ニュートンの運動方程式が出る」の節で、なぜ 0 になるかが分かります）。最後の項は、$\eta = \sin(\pi t/t_1)$ なら $\dfrac{m\pi^2}{4 t_1}\varepsilon^2 \approx 0.123\,\varepsilon^2$ で、表と合います。この項は $\dot{\eta}^2 \geq 0$ の積分なので、**どんなずらし方でも、どんなに長い時間でも正** です。だから、一様な重力の中のボールでは、実際の道で作用は本当に最小になります。
 
 ### やってみよう
 
@@ -366,7 +366,7 @@ $$
 
 となります。**ニュートンの運動方程式（質量 × 加速度 = 力）そのもの** です。単位も見ておくと、$m\ddot{x}$ は $\mathrm{kg\,m/s^2} = \mathrm{N}$、$dV/dx$ は $\mathrm{J/m} = \mathrm{N}$ で、そろっています。
 
-前の節で、ボールの作用を広げたときの $\varepsilon$ の1次の項 $\displaystyle\int (m\dot{y}_0\dot{\eta} - mg\eta)\,dt$ が実際の道で 0 になる理由も、これで分かります。1つ目の項を部分積分すると $-\displaystyle\int m\ddot{y}_0\,\eta\,dt$ になり（両端で $\eta = 0$）、1次の項は $-\displaystyle\int (m\ddot{y}_0 + mg)\,\eta\,dt$ です。実際の道では $m\ddot{y}_0 = -mg$ なので、かっこの中が 0 です。
+「実際の道を少しずらす」の節で、ボールの作用を広げたときの $\varepsilon$ の1次の項 $\displaystyle\int (m\dot{y}_0\dot{\eta} - mg\eta)\,dt$ が実際の道で 0 になる理由も、これで分かります。1つ目の項を部分積分すると $-\displaystyle\int m\ddot{y}_0\,\eta\,dt$ になり（両端で $\eta = 0$）、1次の項は $-\displaystyle\int (m\ddot{y}_0 + mg)\,\eta\,dt$ です。実際の道では $m\ddot{y}_0 = -mg$ なので、かっこの中が 0 です。
 
 $V(x)$ の形を決めないまま、SymPy の `euler_equations`（第3回で使ったもの）で確かめます。
 
