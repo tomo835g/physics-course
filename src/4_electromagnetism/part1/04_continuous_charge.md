@@ -55,7 +55,7 @@ $$
 d\vec E = k\,\frac{dq}{R^2}\,\hat R,\qquad \vec R = \vec r - \vec r_s
 $$
 
-ここで $\vec r_s$ は小さな部分の位置です。電場は重ね合わせられる（ベクトルの和になる）ので、全部の部分の $d\vec E$ を足せば、全体の電場になります。
+ここで $\vec r_s$ は小さな部分の位置、$\vec R$ はそこから測る場所へ向かうベクトル、$R$ はその長さ（距離）、$\hat R = \vec R/R$ は向きだけを表す長さ1のベクトルです。電場は重ね合わせられる（ベクトルの和になる）ので、全部の部分の $d\vec E$ を足せば、全体の電場になります。
 
 $$
 \vec E(\vec r) = \sum \,k\,\frac{\Delta q}{R^2}\,\hat R \;\;\longrightarrow\;\; \int k\,\frac{dq}{R^2}\,\hat R
@@ -100,7 +100,7 @@ for n in [1, 2, 4, 10, 100]:
     print(f"{n:>3} × {n:<3} に区切る：Q = {charge_by_sum(n):.6e} C")
 ```
 
-区切りを細かくしても、電気量はほとんど変わらなくなります（この例は $\sigma$ が $x$ の1次式なので、中心の値を使うと細かく区切る前から正確です）。もう少し難しい密度では、区切りを細かくするほど正確な値に近づきます。この極限の値が、積分の値です。
+この例では、$1 \times 1$（区切らない）のときから値が変わりません。$\sigma$ が $x$ の1次式なので、中心の値が長方形の中の平均とちょうど同じになり、区切る前から正確だからです。もう少し難しい密度では、区切りを細かくするほど正確な値に近づきます。この極限の値が、積分の値です。
 
 ### 逐次積分：1つずつ順に積分する
 
@@ -121,6 +121,7 @@ print("SymPy：Q =", Q_sym)
 
 # SciPy の dblquad(f, x の下端, x の上端, y の下端, y の上端)
 # f は f(y, x) の順に引数を取る（y が先、x があと）
+# lambda y, x: 式 は、y と x を受け取って「式」の値を返す関数を、名前を付けずにその場で作る書き方
 Q_num, err = dblquad(lambda y, x: sigma_plate(x, y), 0, a, 0, a)
 print(f"dblquad：Q = {Q_num:.6e} C（手計算 3σ0 a²/2 = {1.5 * sigma0 * a**2:.6e} C）")
 ```
@@ -134,7 +135,7 @@ print(f"dblquad：Q = {Q_num:.6e} C（手計算 3σ0 a²/2 = {1.5 * sigma0 * a**
 ```python
 R = 0.1   # 円板の半径 [m]
 
-Q_disk, err = dblquad(lambda y, x: sigma0,          # 被積分関数：密度（一様）
+Q_disk, err = dblquad(lambda y, x: sigma0,          # 被積分関数（足し合わせる関数）：密度（一様）
                       -R, R,                         # x の範囲
                       lambda x: -np.sqrt(R**2 - x**2),   # y の下端（x の関数）
                       lambda x:  np.sqrt(R**2 - x**2))   # y の上端（x の関数）
@@ -165,7 +166,7 @@ print(f"tplquad：Q = {Q_ball:.6e} C、密度 × 体積 = {rho0 * 4/3 * np.pi * 
 
 ### やってみよう
 
-`charge_by_sum` の密度を $\sigma_0(1 + (x/a)^2)$ に変え、$n = 1, 2, 4, 10, 100$ で電気量がどう変わるかを見ましょう。区切りを細かくすると、`dblquad` で求めた値に近づくはずです（手計算では $\tfrac{4}{3}\sigma_0 a^2$）。
+密度の関数 `sigma_plate` の `return` の行を `return sigma0 * (1 + (x / a) ** 2)` に変えて（密度は $\sigma_0(1 + (x/a)^2)$ になります）、そのセルを実行し直し、$n = 1, 2, 4, 10, 100$ で電気量がどう変わるかを見ましょう。区切りを細かくすると、`dblquad` で求めた値（`dblquad` のセルも実行し直します）に近づくはずです（手計算では $\tfrac{4}{3}\sigma_0 a^2$。`dblquad` のセルに出る SymPy の式と「手計算」の数は、元の密度のままです）。
 
 重積分の考え方は、これで十分です。電場でやることは、被積分関数が「密度 × 点電荷の電場の式」に変わるだけです。
 
@@ -173,7 +174,7 @@ print(f"tplquad：Q = {Q_ball:.6e} C、密度 × 体積 = {rho0 * 4/3 * np.pi * 
 
 長さ $L$、全電気量 $Q$ の細い棒が、一様に帯電しているとします。線電荷密度は $\lambda = Q/L$ です。棒を $x$ 軸上の $-L/2 \le x \le L/2$ に置き、棒の真ん中から垂直に距離 $d$ 離れた点 $P = (0, d)$ の電場を求めます。
 
-位置 $x$ の長さ $dx$ の部分は、電気量 $dq = \lambda\,dx$ の点電荷です。そこから P へのベクトルは $(-x, d)$、距離は $R = \sqrt{x^2 + d^2}$ で（ここの $d$ は棒からの距離で、$dx$ の「$d$」とは別のものです）、電場の $x$ 成分は左右で打ち消し合い、$y$ 成分だけが残ります。$y$ 成分は $d E_y = k\,dq\,\dfrac{d}{R^3}$ なので
+位置 $x$ の長さ $dx$ の部分は、電気量 $dq = \lambda\,dx$ の点電荷です。そこから P へのベクトルは $(-x, d)$、距離は $R = \sqrt{x^2 + d^2}$ で（ここの $d$ は棒からの距離で、$dx$ の「$d$」とは別のものです）、電場の $x$ 成分は左右で打ち消し合い、$y$ 成分だけが残ります。$y$ 成分は、電場の大きさ $k\,dq/R^2$ に、向きの $y$ 成分 $d/R$ を掛けたもので、$d E_y = k\,dq\,\dfrac{d}{R^3}$ なので
 
 $$
 E_y = k\lambda \int_{-L/2}^{L/2} \frac{d}{(x^2 + d^2)^{3/2}}\,dx
@@ -189,7 +190,7 @@ def rod_field_by_sum(Q, L, d, n):
     xs = -L / 2 + (np.arange(n) + 0.5) * dx       # 各部分の中心の位置 [m]
     dq = lam * dx                                 # 1つの部分の電気量 [C]
     rx, ry = 0 - xs, d - 0 * xs                   # 各部分から点 P へのベクトル
-    r = np.hypot(rx, ry)
+    r = np.hypot(rx, ry)                          # 距離 sqrt(rx² + ry²) [m]
     return np.sum(k * dq * rx / r**3), np.sum(k * dq * ry / r**3)
 
 Q_rod, L_rod, d_rod = 1.0e-9, 0.20, 0.05   # 1 nC、長さ 20 cm、距離 5 cm
@@ -215,7 +216,7 @@ $$
 E_y = \frac{k\lambda L}{d\sqrt{d^2 + L^2/4}} = \frac{kQ}{d\sqrt{d^2 + L^2/4}}
 $$
 
-です（$\lambda L = Q$）。単位は $kQ/d^2$ と同じ N/C で、次元が合っています。数値で比べましょう。また、近づいたとき・遠いときの形も見ます。
+です（$\lambda L = Q$。SymPy の出力は $\dfrac{2kL\lambda}{d\sqrt{L^2 + 4d^2}}$ の形ですが、$\sqrt{L^2 + 4d^2} = 2\sqrt{d^2 + L^2/4}$ なので同じ式です）。単位は $kQ/d^2$ と同じ N/C で、次元が合っています。数値で比べましょう。また、近づいたとき・遠いときの形も見ます。
 
 ```python
 def rod_Ey_exact(Q, L, d):
@@ -285,7 +286,7 @@ for z in [0.001, 0.01, 0.1, 1.0, 10.0]:
           f"σ/(2ε0) = {sigma_d / (2 * eps0):.4e}、kQ/z² = {k * Q_d / z**2:.4e} N/C")
 ```
 
-$z = 0.001\ \mathrm{m}$（円板の半径の 1/100）では、電場は $\sigma/(2\varepsilon_0)$ にほぼ等しくなっています。これは、**面が無限に広いとみなせるときの電場**で、距離によらない一定の値です。単位は $\sigma/\varepsilon_0$ が $\mathrm{(C/m^2)/(F/m)} = \mathrm{C/(F\,m)} = \mathrm{V/m}$ で、電場の単位 N/C と同じです。$z = 10\ \mathrm{m}$ では $kQ/z^2$ とほぼ一致し、遠くから見れば点電荷です。式からも、$z \ll R$ なら $z/\sqrt{z^2+R^2} \to 0$ で $E_z \to \sigma/(2\varepsilon_0)$、$z \gg R$ なら $1 - z/\sqrt{z^2 + R^2} \approx R^2/(2z^2)$ で $E_z \approx \sigma\pi R^2/(4\pi\varepsilon_0 z^2) = kQ/z^2$ と読めます。
+$z = 0.001\ \mathrm{m}$（円板の半径の 1/100）では、電場は $\sigma/(2\varepsilon_0)$ にほぼ等しくなっています。これは、**面が無限に広いとみなせるときの電場**で、距離によらない一定の値です。単位は $\sigma/\varepsilon_0$ が $\mathrm{(C/m^2)/(F/m)} = \mathrm{C/(F\,m)} = \mathrm{V/m}$ で、電場の単位 N/C と同じです。$z = 10\ \mathrm{m}$ では $kQ/z^2$ とほぼ一致し、遠くから見れば点電荷です。式からも、$z \ll R$ なら $z/\sqrt{z^2+R^2} \to 0$ で $E_z \to \sigma/(2\varepsilon_0)$、$z \gg R$ なら $z/\sqrt{z^2 + R^2} = (1 + R^2/z^2)^{-1/2} \approx 1 - R^2/(2z^2)$（$s$ が小さいときの近似 $(1+s)^{-1/2} \approx 1 - s/2$）なので $E_z \approx \sigma\pi R^2/(4\pi\varepsilon_0 z^2) = kQ/z^2$ と読めます。
 
 距離との関係を図にします。
 
