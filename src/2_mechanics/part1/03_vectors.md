@@ -97,8 +97,8 @@ o = np.array([0.0, 0.0])
 arrow(ax, o, a, "C0", "a")
 arrow(ax, a, b, "C1", "b（a の先につなぐ）")
 arrow(ax, o, a + b, "C3", "a + b")
-ax.set_xlim(-1, 6)
-ax.set_ylim(-1, 6)
+ax.set_xlim(-4, 7)
+ax.set_ylim(-3, 7)
 ax.set_aspect("equal")
 ax.set_xlabel("x")
 ax.set_ylabel("y")
@@ -205,7 +205,7 @@ print("速度     :", sp.diff(x_s, t_s), ",", sp.diff(y_s, t_s))
 print("加速度   :", sp.diff(x_s, t_s, 2), ",", sp.diff(y_s, t_s, 2))
 ```
 
-横方向は等速、縦方向だけが重力で変わる、というのがこの動きの特徴です。「$x$ と $y$ は、たがいに邪魔をせずに別々に決まる」と見てよいのは、重力が下向きにしか働いていないからです。
+横方向は等速、縦方向だけが重力で変わる、というのがこの動きの特徴です。「$x$ と $y$ は、たがいに邪魔をせずに別々に決まる」と見てよいのは、加速度の $x$ 成分も $y$ 成分も一定で、もう一方の向きの位置や速度によらないからです（速さの2乗に比例する空気の抵抗があると、抵抗の $x$ 成分が $v_y$ にもよるので、別々には決まりません）。
 
 ## 軌道を描く：放物線になる
 
@@ -279,6 +279,9 @@ k = 0.4
 ax.quiver(xs, ys, k * vxs, k * vys, angles="xy", scale_units="xy", scale=1, color="C3", label="速度 v")
 ax.quiver(xs, ys, k * vxs, 0 * vys, angles="xy", scale_units="xy", scale=1, color="C0", alpha=0.6, label="x 成分")
 ax.quiver(xs, ys, 0 * vxs, k * vys, angles="xy", scale_units="xy", scale=1, color="C2", alpha=0.6, label="y 成分")
+# 矢印の先まで入るように、軸の範囲を軌道より広く取る
+ax.set_xlim(-1, x.max() + k * vx0)
+ax.set_ylim(-k * vy0, y.max() + k * vy0)
 ax.set_aspect("equal")
 ax.set_xlabel("水平距離 x [m]")
 ax.set_ylabel("高さ y [m]")
@@ -471,7 +474,7 @@ for tt in [0.5, 1.0, 2.0]:
     print("t =", tt, "s : r =", np.round(r, 2), "m、v =", np.round(v, 2), "m/s、速さ =", round(np.linalg.norm(v), 2), "m/s")
 ```
 
-$t = 0.5\ \mathrm{s}$ では $\vec{r} \approx (10.83,\ 5.03)\ \mathrm{m}$、$\vec{v} \approx (21.65,\ 7.6)\ \mathrm{m/s}$、速さは約 $22.95\ \mathrm{m/s}$ です。$t = 1.0\ \mathrm{s}$ では $\vec{r} \approx (21.65,\ 7.6)\ \mathrm{m}$、$\vec{v} \approx (21.65,\ 2.7)\ \mathrm{m/s}$、速さは約 $21.82\ \mathrm{m/s}$ です。$t = 2.0\ \mathrm{s}$ では $\vec{r} \approx (43.30,\ 5.4)\ \mathrm{m}$、$\vec{v} \approx (21.65,\ -7.1)\ \mathrm{m/s}$、速さは約 $22.79\ \mathrm{m/s}$ です。$t = 2.0\ \mathrm{s}$ では $v_y$ が負なので、ボールは**下り**です（最高点は約 $1.28\ \mathrm{s}$ だったので、それを過ぎています）。速さは、最高点（$1.28\ \mathrm{s}$）で最小になり、前後で大きくなります。
+$t = 0.5\ \mathrm{s}$ では $\vec{r} \approx (10.83,\ 5.02)\ \mathrm{m}$、$\vec{v} \approx (21.65,\ 7.6)\ \mathrm{m/s}$、速さは約 $22.95\ \mathrm{m/s}$ です。$t = 1.0\ \mathrm{s}$ では $\vec{r} \approx (21.65,\ 7.6)\ \mathrm{m}$、$\vec{v} \approx (21.65,\ 2.7)\ \mathrm{m/s}$、速さは約 $21.82\ \mathrm{m/s}$ です。$t = 2.0\ \mathrm{s}$ では $\vec{r} \approx (43.30,\ 5.4)\ \mathrm{m}$、$\vec{v} \approx (21.65,\ -7.1)\ \mathrm{m/s}$、速さは約 $22.79\ \mathrm{m/s}$ です。$t = 2.0\ \mathrm{s}$ では $v_y$ が負なので、ボールは**下り**です（最高点は約 $1.28\ \mathrm{s}$ だったので、それを過ぎています）。速さは、最高点（$1.28\ \mathrm{s}$）で最小になり、前後で大きくなります。
 
 ### 問4の解答
 
