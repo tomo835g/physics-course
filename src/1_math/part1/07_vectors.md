@@ -102,7 +102,7 @@ ax.set_title("ベクトル a = (3, 2) と成分")
 plt.show()
 ```
 
-`quiver` の `angles="xy", scale_units="xy", scale=1` は、「矢印を軸の目盛りどおりの長さと向きで描く」ための指定です。これを付けないと、画面の大きさに合わせて矢印の長さが調整されてしまいます。以降の図では、上の `draw_arrow` を使い回します。
+`quiver` の `angles="xy", scale_units="xy", scale=1` は、「矢印を軸の目盛りどおりの長さと向きで描く」ための指定です。これを付けないと、画面の大きさに合わせて矢印の長さが調整されてしまいます。以降の図では、上の `draw_arrow` を使い回します。`draw_arrow` の `**kwargs` は、`color` や `width`（矢印の太さ）のような「名前=値」の指定をまとめて受け取り、そのまま `quiver` に渡す書き方です。
 
 3次元では、成分が 3 つになります。$\vec{a} = (a_x, a_y, a_z) = a_x\hat{i} + a_y\hat{j} + a_z\hat{k}$ です。NumPy では、要素が 3 つの配列にするだけです。
 
@@ -113,7 +113,7 @@ print(b, " 成分の数:", b.size)
 
 ### やってみよう
 
-- ベクトル `a` を $(-2,\ 3)$ や $(0,\ -2)$ に変えて、図の矢印がどちらを向くか確かめましょう。成分が負だと、どちらへ進みますか
+- ベクトル `a` を $(-2,\ 3)$ や $(0,\ -2)$ に変えて、図の矢印がどちらを向くか確かめましょう。成分が負だと、どちらへ進みますか（このままだと矢印が図の外に出るので、`ax.set_xlim(-4, 4)`、`ax.set_ylim(-4, 4)` に変えて描きます。`ax.text` の「$a_x=3$」などの文字は、書いたとおりに出るだけなので、消してかまいません）
 - 矢印の始点（`origin`）を $(1,\ 1)$ に変えて描いてみましょう。矢印の長さと向きは変わりますか
 
 ## 大きさと向き
@@ -164,7 +164,7 @@ print(f"大きさ: {np.hypot(F[0], F[1]):.2f} N   向き: {np.degrees(np.arctan2
 print(f"大きさ（np.linalg.norm）: {np.linalg.norm(F):.2f} N")
 ```
 
-水平方向に約 $43.3\ \mathrm{N}$、鉛直方向に $25.0\ \mathrm{N}$ です。大きさを出す道具として、$\sqrt{a_x^2+a_y^2}$ を安全に計算する `np.hypot` と、何成分でも使える `np.linalg.norm` があります。
+水平方向に約 $43.3\ \mathrm{N}$、鉛直方向に $25.0\ \mathrm{N}$ です。大きさを出す道具として、$\sqrt{a_x^2+a_y^2}$ を計算する `np.hypot`（2 成分用）と、何成分でも使える `np.linalg.norm` があります。
 
 大きさが 1 のベクトルは **単位ベクトル** です。どんなベクトルも、自分の大きさで割れば、同じ向きの単位ベクトルになります。$\hat{a} = \vec{a}/|\vec{a}|$ と書きます（大きさ 0 のベクトルは割れません）。「向きだけを取り出す」操作です。
 
@@ -458,7 +458,7 @@ plt.show()
 
 ### やってみよう
 
-- `v_flow` を $(1.5,\ 0)$ や $(2.0,\ 0)$ に変えると、(b) の向きはどうなりますか。$v_{\text{流れ}}=v_{\text{船}}$ のとき、真横に渡れますか
+- `v_flow` を $(1.5,\ 0)$ や $(2.0,\ 0)$ に変えると、(b) の向きはどうなりますか。$v_{\text{流れ}}=v_{\text{船}}$ のとき、真横に渡れますか（渡る時間が、けた外れに大きな数で出ます。そのとき、対岸へ向かう速さはいくつになっているでしょうか）
 - (a) と (b) で、渡るのにかかる時間はどちらが短いですか。それは $y$ 方向の速さのどちらが大きいことに対応しますか
 
 ## 実例：斜面の上の物にはたらく重力を分ける
@@ -511,7 +511,7 @@ p_normal = start + scale * F_normal
 p_gravity = start + scale * gravity
 ax.plot([p_along[0], p_gravity[0]], [p_along[1], p_gravity[1]], "k--", linewidth=0.8)
 ax.plot([p_normal[0], p_gravity[0]], [p_normal[1], p_gravity[1]], "k--", linewidth=0.8)
-ax.plot(*start, "ko")
+ax.plot(start[0], start[1], "ko")
 ax.text(start[0] + 0.1, start[1] - 1.6, r"$m\vec{g}$", color="C3", fontsize=14)
 ax.text(0.0, 2.0, r"$mg\sin\theta$（斜面に沿って）", color="C0", fontsize=11)
 ax.text(p_normal[0] + 0.15, p_normal[1] - 0.25, r"$mg\cos\theta$（斜面に垂直）", color="C1", fontsize=11)
