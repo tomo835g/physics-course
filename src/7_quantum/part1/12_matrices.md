@@ -208,7 +208,7 @@ circle = np.array([np.cos(theta), np.sin(theta)])   # 長さ 1 のベクトル�
 moved = A @ circle                                   # どのベクトルにも A を掛ける
 
 fig, ax = plt.subplots(figsize=(5.5, 5.5))
-ax.plot(*circle, color="gray", label="長さ 1 のベクトルの先")
+ax.plot(*circle, color="gray", label="長さ 1 のベクトルの先")   # * は、横の成分と縦の成分の2行を、x と y の2つに分けて渡す書き方
 ax.plot(*moved, color="C0", label="A を掛けた先")
 for th in np.linspace(0, 2 * np.pi, 12, endpoint=False):   # いくつかの向きで、どこへ移るか
     p = np.array([np.cos(th), np.sin(th)])
@@ -539,7 +539,7 @@ plt.show()
 
 ### 左に置いた電子は、左右を行き来する
 
-左の井戸に電子を置いた状態 $\boldsymbol\psi_L = (1, 0)$ は、定常状態ではありません。対角化の考えで時間の変化を求めます。$\boldsymbol\psi_L$ を固有ベクトルで展開し（$c_\pm = 1/\sqrt2$）、各成分に $e^{-iE_n\tau/\hbar}$ を掛けて戻すと、右の井戸にいる確率は
+左の井戸に電子を置いた状態 $\boldsymbol\psi_L = (1, 0)$ は、定常状態ではありません。対角化の考えで時間の変化を求めます。$\boldsymbol\psi_L$ を固有ベクトルで展開し（$c_\pm = 1/\sqrt2$）、各成分に $e^{-iE_n\tau/\hbar}$ を掛けて戻すと、右の井戸の成分は $\frac12\left(e^{-i(E_0 - t)\tau/\hbar} - e^{-i(E_0 + t)\tau/\hbar}\right) = i\,e^{-iE_0\tau/\hbar}\sin(t\tau/\hbar)$ です（オイラーの公式から $e^{i\theta} - e^{-i\theta} = 2i\sin\theta$）。大きさの2乗をとると、右の井戸にいる確率は
 
 $$
 P_R(\tau) = \sin^2\!\left(\frac{t\,\tau}{\hbar}\right)
