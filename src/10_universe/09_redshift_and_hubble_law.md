@@ -101,7 +101,7 @@ $$
 v \approx cz \qquad (z \ll 1\ \text{のときだけ})
 $$
 
-です。$z = 0.0165$ なら $v \approx 0.0165 \times 30\ \text{万 km/s} \approx 4900$ km/s です。
+です。$z = 0.0165$ なら $v \approx 0.0165 \times 30\ \text{万 km/s} \approx 4950$ km/s です。
 
 特殊相対論のドップラー効果の式（第4回で結果だけ使った $1 + z = \sqrt{(1 + v/c)/(1 - v/c)}$）を、$v/c$ が小さいとして展開すると、$z \approx v/c$ になることを SymPy で確かめます。
 
@@ -207,9 +207,9 @@ for i, (name, lo, hi) in enumerate(ladder):
     ax.text(np.log10(lo) + 0.1, i, name, va="center", fontsize=9, color="white")
 for x, label in [(np.log10(8e3), "天の川銀河の中心"), (np.log10(7.7e5), "アンドロメダ銀河"), (np.log10(1.65e7), "おとめ座銀河団")]:
     ax.axvline(x, color="gray", ls="--", lw=1)
-    ax.text(x, 2.45, label, fontsize=8, ha="center")
+    ax.text(x, 2.45, label, fontsize=8, ha="left" if x > 7 else "center")   # 右端の名前は、隣と重ならないように右へ寄せる
 ax.set_yticks([])
-ax.set_xlabel("距離 [pc] の $\\log_{10}$（1 目盛りで 10 倍）")
+ax.set_xlabel("距離 [pc] の $\\log_{10}$（1 増えるごとに 10 倍）")
 ax.set_ylim(-0.5, 2.8)
 ax.set_title("距離の梯子：物差しの届く範囲が重なるところで、目盛りを合わせる（目安）")
 plt.show()
@@ -299,7 +299,7 @@ plt.show()
 
 「すべての銀河が私たちから遠ざかっている」と聞くと、私たちが宇宙の中心にいるように思えるかもしれません。でも、$v = H_0 d$ の形の法則は、**どの銀河から見ても同じ形** になります。
 
-銀河 A から見た銀河 B の位置を $\vec r_B$、銀河 C の位置を $\vec r_C$ とし、A から見て $\vec v = H_0 \vec r$ が成り立っているとします。B から見た C の位置は $\vec r_C - \vec r_B$、速さは
+銀河 A から見た銀河 B の位置を $\vec r_B$、銀河 C の位置を $\vec r_C$ とし、A から見て $\vec v = H_0 \vec r$ が成り立っているとします（B の速さは $\vec v_B = H_0 \vec r_B$、C の速さは $\vec v_C = H_0 \vec r_C$）。B から見た C の位置は $\vec r_C - \vec r_B$、速さは
 
 $$
 \vec v_C - \vec v_B = H_0 \vec r_C - H_0 \vec r_B = H_0 (\vec r_C - \vec r_B)
