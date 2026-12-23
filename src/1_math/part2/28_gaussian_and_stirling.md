@@ -425,7 +425,7 @@ $$
 \binom n{n/2}2^{-n}\approx\sqrt{\frac2{\pi n}}
 $$
 
-と簡単になります（$n!\approx\sqrt{2\pi n}(n/e)^n$ を 3 か所に入れると、$(n/e)^n$ の部分が打ち消し合います）。`lgamma` による正確な値と比べます。
+と簡単になります。$\binom n{n/2}=\dfrac{n!}{(n/2)!\,(n/2)!}$ の 3 つの階乗に $n!\approx\sqrt{2\pi n}(n/e)^n$ を入れると、累乗の部分は $\dfrac{(n/e)^n}{\left(\frac{n}{2e}\right)^n}=2^n$ で、$2^{-n}$ と打ち消し合います。残る平方根の部分は $\dfrac{\sqrt{2\pi n}}{(\sqrt{\pi n})^2}=\sqrt{\dfrac2{\pi n}}$ です。`lgamma` による正確な値と比べます。
 
 ```python
 n = 10**6
