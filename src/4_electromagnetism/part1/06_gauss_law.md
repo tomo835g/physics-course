@@ -120,7 +120,7 @@ $$
 \vec X(\theta, \varphi) = (a\sin\theta\cos\varphi,\ b\sin\theta\sin\varphi,\ c\cos\theta)
 $$
 
-$\theta$ を $d\theta$、$\varphi$ を $d\varphi$ だけ動かしたときの2つの小さなベクトル $\partial\vec X/\partial\theta\,d\theta$ と $\partial\vec X/\partial\varphi\,d\varphi$ が作る平行四辺形が面素で、面積ベクトル $d\vec A$（大きさが面積、向きが法線）は2つのベクトルの外積で、$d\vec A = \dfrac{\partial\vec X}{\partial\theta} \times \dfrac{\partial\vec X}{\partial\varphi}\,d\theta\,d\varphi$ です（球面なら、大きさは第5回で使った $R^2\sin\theta\,d\theta\,d\varphi$ と同じ式になります）。外積は高校では習いませんが（くわしくは教材1 第8回「内積と外積」）、NumPy の `np.cross` で計算できます。この回では「2つのベクトルの両方に垂直で、大きさが2つが作る平行四辺形の面積のベクトル」が出てくる、と考えれば十分です。ただし、掛ける順番を逆にすると向きが逆になります。ここでは $\partial\vec X/\partial\theta$、$\partial\vec X/\partial\varphi$ の順に掛けると外向きになります（球面なら、計算すると $R^2\sin\theta$ × 外向きの単位ベクトル、になります）。`np.cross` は、最後の軸に3つの成分が並んだ配列どうしなら、格子点ごとにまとめて外積を計算します。面を $\theta, \varphi$ の細かい格子に分け、各格子の中心で $\vec E \cdot d\vec A$ を足します。
+$\partial\vec X/\partial\theta$ は、$\varphi$ を止めて $\theta$ だけで微分したもの（偏微分）です。$\theta$ を $d\theta$、$\varphi$ を $d\varphi$ だけ動かしたときの2つの小さなベクトル $\partial\vec X/\partial\theta\,d\theta$ と $\partial\vec X/\partial\varphi\,d\varphi$ が作る平行四辺形が面素（面の小さな部分）で、面積ベクトル $d\vec A$（大きさが面積、向きが法線）は2つのベクトルの外積で、$d\vec A = \dfrac{\partial\vec X}{\partial\theta} \times \dfrac{\partial\vec X}{\partial\varphi}\,d\theta\,d\varphi$ です（球面なら、大きさは第5回で使った $R^2\sin\theta\,d\theta\,d\varphi$ と同じ式になります）。外積は高校では習いませんが（くわしくは教材1 第8回「内積と外積」）、NumPy の `np.cross` で計算できます。この回では「2つのベクトルの両方に垂直で、大きさが2つが作る平行四辺形の面積のベクトル」が出てくる、と考えれば十分です。ただし、掛ける順番を逆にすると向きが逆になります。ここでは $\partial\vec X/\partial\theta$、$\partial\vec X/\partial\varphi$ の順に掛けると外向きになります（球面なら、計算すると $R^2\sin\theta$ × 外向きの単位ベクトル、になります）。`np.cross` は、最後の軸に3つの成分が並んだ配列どうしなら、格子点ごとにまとめて外積を計算します。面を $\theta, \varphi$ の細かい格子に分け、各格子の中心で $\vec E \cdot d\vec A$ を足します。
 
 ```python
 def surface_flux(charges, abc, nth=400, nph=400, p=2.0):
@@ -143,6 +143,7 @@ def surface_flux(charges, abc, nth=400, nph=400, p=2.0):
         d = X - np.array(pos)                        # 電荷から面上の点へのベクトル
         r = np.linalg.norm(d, axis=-1, keepdims=True)
         E += k * q * d / r ** (p + 1)                # 点電荷の電場（p = 2 がクーロンの法則）
+    # np.einsum("ijk,ijk->ij", E, dA) は、格子点 (i, j) ごとの内積 E・dA（3つの成分 k の積を足す）
     flux = np.sum(np.einsum("ijk,ijk->ij", E, dA)) * (np.pi / nth) * (2 * np.pi / nph)
     return flux, E, dA
 
@@ -273,7 +274,7 @@ for z in [0.05, 0.0733, 0.15, 0.5]:
 
 ### やってみよう
 
-`ball_Ez_by_sum` の `n`（1辺の区切りの数）を 60 から 10、20、100 に変えて、$r = 0.05\ \mathrm{m}$ の値がガウスの法則の式にどう近づくかを見ましょう（`ball_Ez_by_sum(rho_b, R_ball, 0.05, n=10)` のように書きます）。
+`ball_Ez_by_sum` の `n`（1辺の区切りの数）を 60 から 10、20、100 に変えて、$r = 0.05\ \mathrm{m}$ の値がガウスの法則の式にどう近づくかを見ましょう（`ball_Ez_by_sum(rho_b, R_ball, 0.05, n=10)` のように書きます）。100 のずれは 60 のときより少し大きくなります。球の表面を立方体で近似したでこぼこの出方が `n` ごとに違うので、ずれは一直線には小さくなりませんが、10 や 20 のときよりはずっと小さくなります。
 
 グラフにします。
 
@@ -461,7 +462,7 @@ for r1 in [0.05, 0.20]:
     print(f"r = {r1} m：一様な球 {E_ball:7.1f} N/C、球殻 {E_shell:7.1f} N/C")
 ```
 
-$r = 0.05\ \mathrm{m}$ では、一様な球は約 $2247\ \mathrm{N/C}$、球殻は 0 です。$r = 0.20\ \mathrm{m}$ では、どちらも約 $1124\ \mathrm{N/C}$（外では、全電荷 $Q$ を中心に置いた点電荷と同じ）です。球殻の内側は、ガウス面の中に電荷がないので流束が 0 で、球対称なので電場も 0 です。一様な球は、半径 $r$ の球の中の電荷が $Q\,(r/R)^3$ だけあるので、中心から離れるほど電場が強くなります。
+$r = 0.05\ \mathrm{m}$ では、一様な球は約 $2247\ \mathrm{N/C}$、球殻は 0 です。$r = 0.20\ \mathrm{m}$ では、どちらも約 $1123\ \mathrm{N/C}$（外では、全電荷 $Q$ を中心に置いた点電荷と同じ）です。球殻の内側は、ガウス面の中に電荷がないので流束が 0 で、球対称なので電場も 0 です。一様な球は、半径 $r$ の球の中の電荷が $Q\,(r/R)^3$ だけあるので、中心から離れるほど電場が強くなります。
 
 ### 例題2の解答
 
