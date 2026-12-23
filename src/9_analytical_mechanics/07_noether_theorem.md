@@ -216,6 +216,7 @@ for ax, (name, L_) in zip(axes, [("壁なし", L_free), ("壁あり", L_wall)]):
     ax.set_title(name)
     ax.set_xlabel("時間 t [s]")
     ax.grid(True)
+    # np.ptp は、配列の最大 − 最小を返す関数
     print(f"{name}：運動量の和の最大 − 最小 = {np.ptp(p1 + p2):.2e} kg·m/s")
 axes[0].set_ylabel("運動量 [kg·m/s]")
 axes[0].legend()
@@ -339,10 +340,16 @@ $$
 が保存します。理由は、第3回「一番短い道・一番速い道を探す（変分法）」のベルトラミの公式と同じ計算です。$E$ を時間で微分して、連鎖律（$L$ が $q$、$\dot{q}$、$t$ を通して変わる）と積の微分を使うと
 
 $$
+\frac{dE}{dt} = \underbrace{\ddot{q}\,\frac{\partial L}{\partial \dot{q}} + \dot{q}\,\frac{d}{dt}\frac{\partial L}{\partial \dot{q}}}_{\text{積の微分}} - \underbrace{\left(\frac{\partial L}{\partial q}\,\dot{q} + \frac{\partial L}{\partial \dot{q}}\,\ddot{q} + \frac{\partial L}{\partial t}\right)}_{dL/dt\text{（連鎖律）}}
+$$
+
+です。$\ddot{q}\,\partial L/\partial \dot{q}$ の項が打ち消し合い、残りを $\dot{q}$ でくくると
+
+$$
 \frac{dE}{dt} = \dot{q}\left(\frac{d}{dt}\frac{\partial L}{\partial \dot{q}} - \frac{\partial L}{\partial q}\right) - \frac{\partial L}{\partial t}
 $$
 
-になります（$\ddot{q}\,\partial L/\partial \dot{q}$ の項が打ち消し合います）。かっこの中はラグランジュの方程式から 0 なので、$\dfrac{dE}{dt} = -\dfrac{\partial L}{\partial t}$ です。$L$ が $t$ を直接含まなければ、$E$ は保存します。$L$ の形を決めずに、SymPy で確かめます。
+になります。かっこの中はラグランジュの方程式から 0 なので、$\dfrac{dE}{dt} = -\dfrac{\partial L}{\partial t}$ です。$L$ が $t$ を直接含まなければ、$E$ は保存します。$L$ の形を決めずに、SymPy で確かめます。
 
 ```python
 Q, Qd, Qdd = sp.symbols('q qdot qddot')     # q、q'、q'' を別々の変数として表す記号
@@ -483,6 +490,7 @@ X, Y, Xd, Yd, eps_s, F_s = sp.symbols('x y xdot ydot epsilon F')
 L_kepler = sp.Rational(1, 2) * m_s * (Xd**2 + Yd**2) + GM_s * m_s / sp.sqrt(X**2 + Y**2)
 L_pushed = L_kepler + m_s * F_s * X           # 横向きの一様な力 F（1 kg あたり）を加えた場合
 
+# simultaneous=True は、置き換えを順番にではなく一度に行う指定（置き換えた後の文字を、もう一度置き換えないため）
 rotate = {X: X - eps_s * Y, Y: Y + eps_s * X, Xd: Xd - eps_s * Yd, Yd: Yd + eps_s * Xd}
 for name, L_ in [("太陽の引力だけ", L_kepler), ("一様な力も加えた", L_pushed)]:
     dL = sp.diff(L_.subs(rotate, simultaneous=True), eps_s).subs(eps_s, 0)   # ε の1次の変化
