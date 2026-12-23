@@ -94,14 +94,14 @@ s は落ちた距離 [m]、t は落ち始めてからの時間 [s] です。時�
 g = 9.8  # 重力加速度 [m/s^2]（よく知られた値）
 
 # 時間を記号 t として、距離の式を作る
-t = sp.symbols("t", positive=True)
-s = sp.Rational(1, 2) * g * t**2
+t = sp.symbols("t", positive=True)   # positive=True は「t は正の数」という指定
+s = sp.Rational(1, 2) * g * t**2     # sp.Rational(1, 2) は分数 1/2
 
-# t = 1 s と 2 s のときの距離
+# t = 1 s と 2 s のときの距離（s.subs(t, 値) は、式 s の t に値を入れる）
 for t_value in [1, 2]:
     print(f"t = {t_value} s のとき s = {s.subs(t, t_value):.1f} m")
 
-# 速さは距離を時間で微分したもの
+# 速さは距離を時間で微分したもの（sp.diff(s, t) は、s を t で微分する）
 v = sp.diff(s, t)
 print("v =", v, "[m/s]（t は秒）")
 print(f"t = 2 s のとき v = {v.subs(t, 2):.1f} m/s")
@@ -160,7 +160,7 @@ exact = float(ai_answer.subs(x, 1) - ai_answer.subs(x, 0))
 # 0 から 1 を細かく区切って、長方形の面積を足し合わせる
 n = 100000
 x_values = (np.arange(n) + 0.5) / n   # 各長方形の中央の x
-numeric = np.sum(x_values * np.exp(x_values)) / n
+numeric = np.sum(x_values * np.exp(x_values)) / n   # 高さの合計 × 幅 1/n
 
 print(f"式から: {exact:.6f}")
 print(f"数値で: {numeric:.6f}")
@@ -300,6 +300,7 @@ unit_T = np.array([0, 1])   # 周期は s なので (0, 1)
 unit_ai = (unit_g - unit_L) / 2        # √(g/L)
 unit_correct = (unit_L - unit_g) / 2   # √(L/g)
 
+# np.allclose(a, b) は、2つの配列の数がすべて（ほぼ）等しければ True
 print("周期 T の単位          :", unit_T)
 print("AI の式 √(g/L) の単位  :", unit_ai, "→ 一致:", np.allclose(unit_ai, unit_T))
 print("正しい式 √(L/g) の単位 :", unit_correct, "→ 一致:", np.allclose(unit_correct, unit_T))
@@ -495,7 +496,7 @@ print("AI との差   :", sp.simplify(correct - ai_answer))
 
 # 数値の微分でも確かめる（x = 1 で）
 h = 1e-6
-fn = sp.lambdify(x, f)
+fn = sp.lambdify(x, f)   # SymPy の式 f を、数を入れて計算できる Python の関数に変える
 print("数値の微分      :", (fn(1 + h) - fn(1)) / h)
 print("AI の答えの値   :", float(ai_answer.subs(x, 1)))
 print("正しい答えの値  :", float(correct.subs(x, 1)))
