@@ -189,7 +189,7 @@ cases = {
 fig, axes = plt.subplots(1, 3, figsize=(14, 3.8), sharey=True)
 for ax, (name, mu_z) in zip(axes, cases.items()):
     z_screen = (z0 + deflection(mu_z)) * 1e3        # 板の上の位置 [mm]
-    ax.hist(z_screen, bins=120, range=(-0.25, 0.25))
+    ax.hist(z_screen, bins=240, range=(-0.5, 0.5))
     ax.set_title(name)
     ax.set_xlabel("板の上の位置 z [mm]")
 axes[0].set_ylabel("着いた原子の数")
@@ -205,7 +205,7 @@ plt.show()
 
 ### やってみよう
 
-`cases` の2つ目を $\ell = 2$（`rng.choice([-2, -1, 0, 1, 2], n_atoms)`）に変えて、山がいくつになるかを見ましょう。また `v_Ag` を 300 m/s や 800 m/s に変えると、ずれはどう変わるでしょうか（$t^2$ に比例するので、$1/v^2$ に比例するはずです）。
+`cases` の2つ目を $\ell = 2$（`rng.choice([-2, -1, 0, 1, 2], n_atoms)`）に変えて、山がいくつになるかを見ましょう。次に、2つ目を $\ell = 1$ に戻してから、1つ前のセルの `v_Ag` を 300 m/s や 800 m/s に変えて、2つのセルを順に動かし直すと、ずれはどう変わるでしょうか（$t^2$ に比例するので、$1/v^2$ に比例するはずです）。
 
 ## スピン $1/2$：$S_z$ は $\pm\hbar/2$ の2つだけ
 
