@@ -148,20 +148,21 @@ SymPy で、係数の式をそのまま計算してみましょう。$f(x)=\sqrt
 ```python
 x_sym = sp.symbols("x")
 f_expr = sp.sqrt(x_sym)
+a0 = 4   # 展開する点 a
 
 for n in range(4):
-    coeff = sp.diff(f_expr, x_sym, n).subs(x_sym, 4) / sp.factorial(n)
-    print(f"n = {n}:  f^({n})(4)/{n}! = {coeff}")
+    coeff = sp.diff(f_expr, x_sym, n).subs(x_sym, a0) / sp.factorial(n)
+    print(f"n = {n}:  f^({n})({a0})/{n}! = {coeff}")
 
-# SymPy の series で、まとめて出した結果（(x-4) のべきで並べる）
-print(sp.series(f_expr, x_sym, 4, 4))
+# SymPy の series で、まとめて出した結果（(x-a) のべきで、3次まで並べる）
+print(sp.series(f_expr, x_sym, a0, 4))
 ```
 
 `n = 0` から `n = 2` の行に、手で出した $2$、$\dfrac14$、$-\dfrac{1}{64}$ と同じ係数が並びます。最後の行の `series` の結果では、1次までの部分 $2 + \dfrac14(x-4)$ が、かっこを外した $1 + \dfrac{x}{4}$ の形で、`1` と `x/4` に分かれて出ます（同じ式です）。`series` が最後に付ける `O((x - 4)**4, (x, 4))` は、「ここから先の項は省略した」という記号です。
 
 ### やってみよう
 
-- `f_expr` を `sp.exp(x_sym)` に変えて、$a=0$ の係数を出してみましょう（`subs(x_sym, 4)` の `4` と、`series` の `x_sym` のすぐ後の `4` も `0` に）。どんな数が並びますか
+- `f_expr` を `sp.exp(x_sym)` に変えて、$a=0$ の係数を出してみましょう（`a0 = 4` の行も `a0 = 0` に）。どんな数が並びますか
 - `range(4)` を `range(6)` にして、係数がどう続くか見ましょう
 
 ## よく使う関数のマクローリン展開
